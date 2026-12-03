@@ -1,1 +1,785 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="KfvQwoyOWHTTAf-rvSZL3X5_CO4Ax1LBeCtlpO5dm70">
+<meta name="description" content="MosesDigital provides free online business calculators, import and export resources, productivity tools and practical digital products.">
+<meta name="keywords" content="MosesDigital, business tools Kenya, free calculators, import export, small business resources">
+<meta name="author" content="MosesDigital">
+
+<title>MosesDigital | Smart Tools. Better Business.</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  background: #f4f7ff;
+  color: #25334a;
+}
+
+header {
+  background: linear-gradient(120deg, #102d59, #3446a0, #713cb8);
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+header h1 {
+  font-size: clamp(28px, 5vw, 38px);
+  letter-spacing: 1px;
+}
+
+header p {
+  color: #dce9ff;
+  font-size: 15px;
+}
+
+nav {
+  background: #13264b;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 13px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+  background: #36c9a5;
+  color: #10213b;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #dff7ff, #f0e6ff, #fff1d7);
+}
+
+.hero h2 {
+  color: #283c89;
+  font-size: clamp(26px, 5vw, 38px);
+  margin-bottom: 14px;
+}
+
+.hero p {
+  max-width: 780px;
+  margin: auto;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 30px 18px;
+}
+
+.section-title {
+  text-align: center;
+  color: #354b98;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section-intro {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 28px;
+  color: #526177;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  margin: 25px 0 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(35,55,100,.09);
+  border: 1px solid #e2e8f5;
+  display: flex;
+  flex-direction: column;
+  min-height: 240px;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(35,55,100,.15);
+}
+
+.card:nth-child(6n+1) { border-top: 5px solid #30c6a4; }
+.card:nth-child(6n+2) { border-top: 5px solid #7857dc; }
+.card:nth-child(6n+3) { border-top: 5px solid #ffb547; }
+.card:nth-child(6n+4) { border-top: 5px solid #339be8; }
+.card:nth-child(6n+5) { border-top: 5px solid #ec65a5; }
+.card:nth-child(6n)   { border-top: 5px solid #20b9b2; }
+
+.card-icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #30448c;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #526177;
+  font-size: 15px;
+  flex-grow: 1;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  background: linear-gradient(90deg, #2bc3a1, #61dfbd);
+  color: #10344b;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 9px;
+  margin-top: 18px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn:hover {
+  filter: brightness(.95);
+}
+
+.feature {
+  background: linear-gradient(120deg, #182f64, #3b4e9b);
+  color: white;
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.feature h2 {
+  color: #5ee0bb;
+  margin-bottom: 12px;
+}
+
+.feature p {
+  max-width: 800px;
+  margin: auto;
+}
+
+.content-page {
+  display: none;
+}
+
+.content-page.active {
+  display: block;
+}
+
+section {
+  background: white;
+  margin: 20px 0;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(35,55,100,.06);
+  scroll-margin-top: 15px;
+}
+
+section h2 {
+  color: #354b98;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e7eafb;
+  padding-bottom: 10px;
+}
+
+h3 {
+  color: #176b82;
+  margin: 18px 0 8px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+ul, ol {
+  padding-left: 23px;
+  margin: 10px 0 18px;
+}
+
+li {
+  margin-bottom: 7px;
+}
+
+a {
+  color: #256bb0;
+}
+
+.tool-card {
+  background: #f4f8ff;
+  border: 1px solid #dce7f7;
+  border-left: 5px solid #6d62d8;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbcbd7;
+  border-radius: 7px;
+  font-size: 16px;
+  background: white;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.calculator-grid > div {
+  min-width: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+button.calculate {
+  background: linear-gradient(90deg, #27bfa0, #52d9bc);
+  color: #10344b;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 18px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+  font-weight: bold;
+}
+
+.result {
+  background: #e6f5ff;
+  padding: 17px;
+  margin-top: 18px;
+  border-radius: 8px;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+
+.note {
+  font-size: 14px;
+  color: #526575;
+  margin-top: 8px;
+}
+
+footer {
+  background: #13264b;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer a {
+  color: #bcefe2;
+  text-decoration: none;
+  margin: 5px 9px;
+  display: inline-block;
+}
+
+footer a:hover {
+  color: #ffcc70;
+}
+
+.small {
+  font-size: 13px;
+  color: #dce9ff;
+  margin-top: 15px;
+}
+
+.back-home {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 29px; }
+  nav a { font-size: 13px; padding: 7px 9px; }
+  .hero { padding: 38px 17px; }
+  .hero h2 { font-size: 27px; }
+  .hero p { font-size: 15px; }
+  .container { padding: 20px 14px; }
+  .cards { grid-template-columns: 1fr; }
+  section { padding: 19px; }
+  .calculator-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MosesDigital</h1>
+  <p>SMART TOOLS. BETTER BUSINESS.</p>
+</header>
+
+<nav>
+  <a href="#" class="active" onclick="showPage('home',this);return false;">Home</a>
+  <a href="#" onclick="showPage('tools',this);return false;">Free Tools</a>
+  <a href="#" onclick="showPage('trade',this);return false;">Import &amp; Export</a>
+  <a href="#" onclick="showPage('business',this);return false;">Business</a>
+  <a href="#" onclick="showPage('productivity',this);return false;">Productivity</a>
+  <a href="#" onclick="showPage('store',this);return false;">Digital Store</a>
+  <a href="#" onclick="showPage('about',this);return false;">About</a>
+</nav>
+
+<main>
+
+<!-- HOME -->
+
+<div id="home" class="content-page active">
+
+  <div class="hero">
+    <h2>Tools That Make Business Simpler</h2>
+    <p>
+      Your everyday resource for business, money and productivity.
+      Explore free online tools, practical business guides and useful
+      digital resources — all in one place.
+    </p>
+  </div>
+
+  <div class="container">
+
+    <h2 class="section-title">Explore MosesDigital</h2>
+
+    <p class="section-intro">
+      Choose a category below to access useful tools and resources
+      for entrepreneurs, small businesses and creators.
+    </p>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="card-icon">🧮</div>
+        <h3>Free Online Tools</h3>
+        <p>Calculate income, expenses, costs, pricing and profit with practical business calculators.</p>
+        <a class="btn" href="#" onclick="showPage('tools');return false;">Explore Free Tools</a>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📦</div>
+        <h3>Import &amp; Export</h3>
+        <p>Explore trade basics, customs clearance, documentation, landed costs and useful official links.</p>
+        <a class="btn" href="#" onclick="showPage('trade');return false;">Explore Trade Guides</a>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📈</div>
+        <h3>Small Business Resources</h3>
+        <p>Practical guidance on business planning, cash flow, record keeping, pricing and growth.</p>
+        <a class="btn" href="#" onclick="showPage('business');return false;">Explore Business</a>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">✨</div>
+        <h3>Productivity</h3>
+        <p>Simple techniques and digital tools to organise your work, manage time and get more done.</p>
+        <a class="btn" href="#" onclick="showPage('productivity');return false;">Explore Productivity</a>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🛍️</div>
+        <h3>Digital Store</h3>
+        <p>Discover practical downloadable business kits, planners and digital resources.</p>
+        <a class="btn" href="#" onclick="showPage('store');return false;">Visit Digital Store</a>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🌐</div>
+        <h3>About MosesDigital</h3>
+        <p>Learn about our mission, contact us and read important website information.</p>
+        <a class="btn" href="#" onclick="showPage('about');return false;">About &amp; Contact</a>
+      </article>
+
+    </div>
+
+    <div class="feature">
+      <h2>Work Smarter. Grow Better.</h2>
+      <p>
+        MosesDigital provides accessible, practical digital tools and
+        resources for entrepreneurs and creators in Kenya, across Africa
+        and worldwide. Our goal is to help you save time, simplify tasks
+        and make better business decisions.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- FREE TOOLS -->
+
+<div id="tools" class="content-page">
+  <div class="hero">
+    <h2>Free Online Business Tools</h2>
+    <p>Practical calculators to help you understand costs, finances and business performance.</p>
+  </div>
+
+  <div class="container">
+    <a class="back-home" href="#" onclick="showPage('home');return false;">← Back to Home</a>
+
+    <section>
+      <h2>Business Income &amp; Expense Calculator</h2>
+      <p>Calculate your total income, expenses, net profit or loss and profit margin.</p>
+
+      <label for="income">Total Business Income (KSh)</label>
+      <input type="number" id="income" min="0" step="0.01" placeholder="Enter total income">
+
+      <label for="expenses">Total Business Expenses (KSh)</label>
+      <input type="number" id="expenses" min="0" step="0.01" placeholder="Enter total expenses">
+
+      <button class="calculate" type="button" onclick="calculateBusiness()">Calculate Results</button>
+
+      <div class="result" id="results" aria-live="polite">Your results will appear here.</div>
+    </section>
+
+    <section>
+      <h2>Business Cost &amp; Pricing Calculator</h2>
+      <p>Calculate your total business costs, unit cost, suggested selling price and expected profit.</p>
+
+      <label for="product">Product or Business Item</label>
+      <input type="text" id="product" placeholder="e.g. shoes, bags, electronics">
+
+      <label for="quantity">Number of Units</label>
+      <input type="number" id="quantity" min="1" step="1" value="1">
+
+      <div class="calculator-grid">
+        <div>
+          <label for="purchase">Purchase / Production Cost (KSh)</label>
+          <input type="number" id="purchase" min="0" step="0.01" value="0">
+        </div>
+        <div>
+          <label for="transport">Transport / Shipping (KSh)</label>
+          <input type="number" id="transport" min="0" step="0.01" value="0">
+        </div>
+        <div>
+          <label for="packaging">Packaging Cost (KSh)</label>
+          <input type="number" id="packaging" min="0" step="0.01" value="0">
+        </div>
+        <div>
+          <label for="labour">Labour Cost (KSh)</label>
+          <input type="number" id="labour" min="0" step="0.01" value="0">
+        </div>
+        <div>
+          <label for="other">Taxes &amp; Other Charges (KSh)</label>
+          <input type="number" id="other" min="0" step="0.01" value="0">
+        </div>
+        <div>
+          <label for="overheads">Business Overheads (KSh)</label>
+          <input type="number" id="overheads" min="0" step="0.01" value="0">
+        </div>
+        <div>
+          <label for="markup">Desired Markup (%)</label>
+          <input type="number" id="markup" min="0" step="0.01" value="30">
+        </div>
+      </div>
+
+      <p class="note">Markup is calculated on cost, not on selling price.</p>
+
+      <button class="calculate" type="button" onclick="calculateCost()">Calculate Cost &amp; Selling Price</button>
+
+      <div class="result" id="cost-results" aria-live="polite">Your pricing results will appear here.</div>
+    </section>
+
+  </div>
+</div>
+
+<!-- IMPORT EXPORT -->
+
+<div id="trade" class="content-page">
+  <div class="hero">
+    <h2>Import &amp; Export Resources</h2>
+    <p>Practical information to help you understand international trade and customs procedures.</p>
+  </div>
+
+  <div class="container">
+    <a class="back-home" href="#" onclick="showPage('home');return false;">← Back to Home</a>
+
+    <section>
+      <h2>How to Start an Import Business</h2>
+      <ol>
+        <li>Identify products with market demand.</li>
+        <li>Research reliable international suppliers.</li>
+        <li>Compare supplier prices and shipping costs.</li>
+        <li>Confirm import permits and regulatory requirements.</li>
+        <li>Calculate the complete landed cost.</li>
+        <li>Arrange shipping and customs clearance.</li>
+        <li>Plan distribution and sales.</li>
+      </ol>
+
+      <h3>Essential Import Documents</h3>
+      <ul>
+        <li>Commercial invoice.</li>
+        <li>Packing list.</li>
+        <li>Bill of Lading or Airway Bill.</li>
+        <li>Import declaration documents.</li>
+        <li>Certificate of Origin, where required.</li>
+        <li>Certificate of Conformity, where applicable.</li>
+        <li>Relevant import permits and licences.</li>
+      </ul>
+
+      <h3>Customs Clearance</h3>
+      <p>
+        Customs clearance involves submitting required documentation,
+        correctly classifying goods, assessing applicable taxes and duties,
+        and obtaining customs release. Importers may engage licensed
+        customs agents to assist.
+      </p>
+    </section>
+
+    <section>
+      <h2>Exporting Goods from Kenya</h2>
+      <ol>
+        <li>Identify a suitable export market.</li>
+        <li>Research destination-country requirements.</li>
+        <li>Identify buyers and agree on commercial terms.</li>
+        <li>Prepare invoices and packing documentation.</li>
+        <li>Obtain applicable export permits and certificates.</li>
+        <li>Arrange transport, insurance and customs procedures.</li>
+      </ol>
+
+      <h3>Understanding Landed Costs</h3>
+      <p>Landed cost is the total cost of getting imported goods to their intended destination.</p>
+      <ul>
+        <li>Purchase price.</li>
+        <li>International freight.</li>
+        <li>Insurance.</li>
+        <li>Customs duties.</li>
+        <li>Applicable taxes and levies.</li>
+        <li>Clearing and handling charges.</li>
+        <li>Local transportation.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Useful Official Trade Resources</h2>
+      <ul>
+        <li><a href="https://www.kra.go.ke/" target="_blank" rel="noopener">Kenya Revenue Authority (KRA)</a></li>
+        <li><a href="https://www.kentrade.go.ke/" target="_blank" rel="noopener">KenTrade</a></li>
+        <li><a href="https://www.kebs.org/" target="_blank" rel="noopener">Kenya Bureau of Standards (KEBS)</a></li>
+        <li><a href="https://www.kephis.go.ke/" target="_blank" rel="noopener">KEPHIS</a></li>
+      </ul>
+      <p><strong>Important:</strong> Always confirm current regulations, product classification and taxes with the relevant authorities before committing to an import or export transaction.</p>
+    </section>
+  </div>
+</div>
+
+<!-- BUSINESS -->
+
+<div id="business" class="content-page">
+  <div class="hero">
+    <h2>Small Business Resources</h2>
+    <p>Practical guidance for planning, managing and growing a small business.</p>
+  </div>
+
+  <div class="container">
+    <a class="back-home" href="#" onclick="showPage('home');return false;">← Back to Home</a>
+
+    <section>
+      <h2>Business Planning</h2>
+      <p>A business plan provides direction. Identify your products, target customers, competitors, operating costs, marketing strategy and financial goals.</p>
+
+      <h3>Financial Record Keeping</h3>
+      <p>Maintain accurate records of business income, expenses, purchases, sales and payments. Good records help you understand business performance and prepare for tax obligations.</p>
+
+      <h3>Managing Cash Flow</h3>
+      <p>Monitor money entering and leaving your business. Plan payments carefully, control unnecessary spending and maintain adequate operating funds.</p>
+
+      <h3>Pricing Your Products</h3>
+      <p>Consider purchase costs, transportation, operating expenses, taxes and desired profit when setting prices. Review your prices regularly as costs and market conditions change.</p>
+    </section>
+
+    <section>
+      <h2>Customer Service &amp; Business Growth</h2>
+      <p>Respond promptly to customer enquiries, communicate honestly, deliver on promises and address complaints professionally. Good customer service encourages repeat business.</p>
+
+      <h3>Practical Growth Steps</h3>
+      <ul>
+        <li>Understand your target market.</li>
+        <li>Build a reliable customer base.</li>
+        <li>Promote your products online.</li>
+        <li>Monitor business performance.</li>
+        <li>Reinvest carefully in business growth.</li>
+        <li>Explore new markets and opportunities.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<!-- PRODUCTIVITY -->
+
+<div id="productivity" class="content-page">
+  <div class="hero">
+    <h2>Productivity Resources</h2>
+    <p>Organise your work, manage your time and make everyday tasks easier.</p>
+  </div>
+
+  <div class="container">
+    <a class="back-home" href="#" onclick="showPage('home');return false;">← Back to Home</a>
+
+    <section>
+      <h2>Simple Productivity Techniques</h2>
+
+      <h3>Daily Planning</h3>
+      <p>Write down your most important tasks each day. Prioritise activities according to urgency and importance.</p>
+
+      <h3>Time Management</h3>
+      <p>Allocate specific periods for important activities. Avoid unnecessary interruptions and review your progress regularly.</p>
+
+      <h3>Digital Organisation</h3>
+      <p>Organise business documents, invoices, customer information and important files using clearly labelled folders.</p>
+
+      <h3>Working More Efficiently</h3>
+      <ul>
+        <li>Set realistic daily goals.</li>
+        <li>Break large tasks into smaller activities.</li>
+        <li>Reduce distractions.</li>
+        <li>Review completed tasks.</li>
+        <li>Make time for learning new skills.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Useful Free Digital Tools</h2>
+      <ul>
+        <li><a href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a> – Design and marketing materials.</li>
+        <li><a href="https://docs.google.com/" target="_blank" rel="noopener">Google Docs</a> – Online document creation.</li>
+        <li><a href="https://sheets.google.com/" target="_blank" rel="noopener">Google Sheets</a> – Spreadsheets and record keeping.</li>
+        <li><a href="https://calendar.google.com/" target="_blank" rel="noopener">Google Calendar</a> – Scheduling and planning.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<!-- STORE -->
+
+<div id="store" class="content-page">
+  <div class="hero">
+    <h2>MosesDigital Store</h2>
+    <p>Practical downloadable resources designed to help you organise, manage and grow your business.</p>
+  </div>
+
+  <div class="container">
+    <a class="back-home" href="#" onclick="showPage('home');return false;">← Back to Home</a>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">📘</div>
+        <h3>Small Business Management Kit</h3>
+        <p>Practical resources to help small business owners manage daily operations and stay organised.</p>
+        <a class="btn" href="https://payhip.com/b/muIQX" target="_blank" rel="noopener">View Product</a>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📊</div>
+        <h3>Profit &amp; Growth Kit</h3>
+        <p>Business trackers, planners and practical resources for monitoring performance and supporting growth.</p>
+        <a class="btn" href="https://payhip.com/b/sA1YC" target="_blank" rel="noopener">View Product</a>
+      </article>
+    </div>
+
+    <section>
+      <h2>Digital Resources for Better Business</h2>
+      <p>Explore downloadable tools and practical resources from MosesDigital. Visit the store to view product details and available downloads.</p>
+      <a class="btn" href="https://payhip.com/b/muIQX" target="_blank" rel="noopener">Visit MosesDigital Store</a>
+    </section>
+  </div>
+</div>
+
+<!-- ABOUT / CONTACT / POLICIES -->
+
+<div id="about" class="content-page">
+  <div class="hero">
+    <h2>About MosesDigital</h2>
+    <p>Smart tools and practical resources for entrepreneurs and creators.</p>
+  </div>
+
+  <div class="container">
+    <a class="back-home" href="#" onclick="showPage('home');return false;">← Back to Home</a>
+
+    <section>
+      <h2>Our Mission</h2>
+      <p>MosesDigital is a digital platform dedicated to providing useful, accessible and practical online tools and resources to individuals, entrepreneurs and small businesses.</p>
+      <p>Our mission is to make digital tools and useful business information accessible, helping people save time, improve productivity and grow their businesses.</p>
+
+      <h3>Our Vision</h3>
+      <p>To become a trusted digital resource for entrepreneurs and small businesses across Africa and beyond.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact MosesDigital</h2>
+      <p>Have a question, suggestion or business enquiry? We would love to hear from you.</p>
+      <p>Email: <a href="mailto:mosesdigital254@gmail.com">mosesdigital254@gmail.com</a></p>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last updated: December 2026</strong></p>
+      <p>MosesDigital respects the privacy of visitors. This website provides free online tools and informational resources.</p>
+
+      <h3>Information Collection</h3>
+      <p>Our calculators process figures entered by visitors within their browser. They do not require visitors to submit financial information to MosesDigital.</p>
+
+      <h3>Cookies and Advertising</h3>
+      <p>Third-party services, including advertising providers, may use cookies or similar technologies if implemented on this website. Visitors should review the privacy policies of those providers.</p>
+
+      <h3>External Links</h3>
+      <p>Our website may contain links to external websites. MosesDigital is not responsible for the privacy practices or content of third-party websites.</p>
+
+      <h3>Contact</h3>
+      <p>For privacy-related enquiries, contact <a href="mailto:mosesdigital254@gmail.com">mosesdigital254@gmail.com</a>.</p>
+    </section>
+
+    <section id="disclaimer">
+      <h2>Disclaimer</h2>
+      <p>Information published on MosesDigital is provided for general educational and informational purposes. It should not be treated as legal, tax, customs or professional financial advice.</p>
+      <p>Import and export regulations, taxes and procedures may change. Always confirm current requirements with relevant authorities before making business decisions.</p>
+      <p>Calculator results are estimates based on figures entered by visitors and should be independently verified.</p>
+    </section>
+  </div>
+</div>
+
+</main>
+
