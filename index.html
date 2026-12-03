@@ -783,3 +783,189 @@ footer a:hover {
 
 </main>
 
+<footer>
+  <h3 style="color:white">MosesDigital</h3>
+  <p>SMART TOOLS. BETTER BUSINESS.</p>
+
+  <p>
+    <a href="#" onclick="showPage('home');return false;">Home</a>
+    <a href="#" onclick="showPage('tools');return false;">Free Tools</a>
+    <a href="#" onclick="showPage('trade');return false;">Import &amp; Export</a>
+    <a href="#" onclick="showPage('business');return false;">Business</a>
+    <a href="#" onclick="showPage('productivity');return false;">Productivity</a>
+    <a href="#" onclick="showPage('store');return false;">Digital Store</a>
+    <a href="#" onclick="showPage('about');return false;">About</a>
+  </p>
+
+  <p class="small">
+    © 2026 MosesDigital. All rights reserved.
+  </p>
+</footer>
+
+<script>
+/* PAGE NAVIGATION */
+
+function showPage(pageId, clickedLink) {
+  const pages = document.querySelectorAll(".content-page");
+
+  pages.forEach(function(page) {
+    page.classList.remove("active");
+  });
+
+  const selectedPage = document.getElementById(pageId);
+
+  if (selectedPage) {
+    selectedPage.classList.add("active");
+  }
+
+  document.querySelectorAll("nav a").forEach(function(link) {
+    link.classList.remove("active");
+  });
+
+  if (clickedLink) {
+    clickedLink.classList.add("active");
+  } else {
+    document.querySelectorAll("nav a").forEach(function(link) {
+      if (link.getAttribute("onclick") &&
+          link.getAttribute("onclick").includes("'" + pageId + "'")) {
+        link.classList.add("active");
+      }
+    });
+  }
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+/* MONEY FORMATTING */
+
+function formatMoney(amount) {
+  return amount.toLocaleString("en-KE", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  });
+}
+
+/* INCOME AND EXPENSE CALCULATOR */
+
+function calculateBusiness() {
+  const incomeField = document.getElementById("income");
+  const expenseField = document.getElementById("expenses");
+  const results = document.getElementById("results");
+
+  const income = Number(incomeField.value);
+  const expenses = Number(expenseField.value);
+
+  if (
+    incomeField.value === "" ||
+    expenseField.value === "" ||
+    !Number.isFinite(income) ||
+    !Number.isFinite(expenses) ||
+    income < 0 ||
+    expenses < 0
+  ) {
+    results.textContent =
+      "Please enter valid, non-negative income and expense amounts.";
+    return;
+  }
+
+  const profit = income - expenses;
+
+  const margin = income > 0
+    ? (profit / income) * 100
+    : 0;
+
+  results.textContent =
+    "BUSINESS FINANCIAL RESULTS\n\n" +
+    "Total Income: KSh " + formatMoney(income) + "\n" +
+    "Total Expenses: KSh " + formatMoney(expenses) + "\n" +
+    (profit >= 0 ? "Net Profit: " : "Net Loss: ") +
+    "KSh " + formatMoney(Math.abs(profit)) + "\n" +
+    "Profit Margin: " + margin.toFixed(2) + "%";
+}
+
+/* BUSINESS COST AND PRICING CALCULATOR */
+
+function calculateCost() {
+  const ids = [
+    "quantity",
+    "purchase",
+    "transport",
+    "packaging",
+    "labour",
+    "other",
+    "overheads",
+    "markup"
+  ];
+
+  const values = {};
+  const results = document.getElementById("cost-results");
+
+  for (const id of ids) {
+    const input = document.getElementById(id);
+
+    if (
+      input.value === "" ||
+      !Number.isFinite(Number(input.value)) ||
+      Number(input.value) < 0
+    ) {
+      results.textContent =
+        "Please fill in all calculator fields with valid non-negative numbers.";
+      return;
+    }
+
+    values[id] = Number(input.value);
+  }
+
+  const quantity = values.quantity;
+
+  if (!Number.isInteger(quantity) || quantity < 1) {
+    results.textContent =
+      "Number of units must be a whole number greater than zero.";
+    return;
+  }
+
+  const totalCost =
+    values.purchase +
+    values.transport +
+    values.packaging +
+    values.labour +
+    values.other +
+    values.overheads;
+
+  const unitCost = totalCost / quantity;
+
+  const markup = values.markup;
+
+  const sellingPrice = unitCost * (1 + markup / 100);
+
+  const totalSales = sellingPrice * quantity;
+
+  const totalProfit = totalSales - totalCost;
+
+  const profitMargin = totalSales > 0
+    ? (totalProfit / totalSales) * 100
+    : 0;
+
+  const product = document.getElementById("product").value.trim();
+
+  results.textContent =
+    "BUSINESS COST & PRICING RESULTS\n\n" +
+    (product ? "Product: " + product + "\n" : "") +
+    "Quantity: " + quantity.toLocaleString("en-KE") + "\n" +
+    "Total Business Cost: KSh " + formatMoney(totalCost) + "\n" +
+    "Cost Per Unit: KSh " + formatMoney(unitCost) + "\n" +
+    "Markup: " + markup.toFixed(2) + "%\n" +
+    "Suggested Selling Price Per Unit: KSh " +
+      formatMoney(sellingPrice) + "\n" +
+    "Projected Total Sales: KSh " + formatMoney(totalSales) + "\n" +
+    "Expected Total Profit: KSh " + formatMoney(totalProfit) + "\n" +
+    "Profit Margin: " + profitMargin.toFixed(2) + "%";
+}
+</script>
+
+</body>
+</html>
+
