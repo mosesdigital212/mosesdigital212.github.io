@@ -1,1 +1,471 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="google-site-verification" content="KfvQwoyOWHTTAf-rvSZL3X5_CO4Ax1LBeCtlpO5dm70">
+
+<meta name="description" content="MosesDigital offers practical free business calculators, import and export education, small business management resources and affordable digital products.">
+
+<meta name="keywords" content="MosesDigital, Kenya business tools, import export, small business management, business calculators, digital products">
+
+<meta name="author" content="MosesDigital">
+
+<title>MosesDigital | Smart Tools. Better Business.</title>
+
+<style>
+:root{
+ --navy:#102448;
+ --blue:#1769aa;
+ --teal:#079b91;
+ --gold:#f2b632;
+ --purple:#7654c8;
+ --light:#f3f7fc;
+ --dark:#26354b;
+ --white:#ffffff;
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+ margin:0;
+ font-family:Arial,Helvetica,sans-serif;
+ background:var(--light);
+ color:var(--dark);
+ line-height:1.7;
+}
+
+a{
+ color:var(--blue);
+ text-decoration:none;
+}
+
+header{
+ background:var(--navy);
+ color:white;
+ padding:15px 5%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:12px;
+}
+
+.brand{
+ font-size:24px;
+ font-weight:800;
+}
+
+.brand span{color:var(--gold)}
+
+.tagline{
+ font-size:12px;
+ color:#d5e5f5;
+ letter-spacing:1px;
+}
+
+nav{
+ display:flex;
+ flex-wrap:wrap;
+ gap:7px;
+}
+
+nav a{
+ color:white;
+ padding:8px 10px;
+ border-radius:7px;
+ font-size:13px;
+}
+
+nav a:hover{background:#24436f}
+
+.hero{
+ padding:65px 7%;
+ color:white;
+ background:linear-gradient(120deg,#102448,#1769aa,#079b91);
+}
+
+.hero-inner{
+ max-width:1050px;
+ margin:auto;
+}
+
+.hero h1{
+ font-size:clamp(32px,5vw,52px);
+ line-height:1.15;
+ margin:0 0 18px;
+}
+
+.hero p{
+ font-size:18px;
+ max-width:720px;
+ color:#edf7ff;
+}
+
+.hero-actions{
+ display:flex;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-top:25px;
+}
+
+.btn{
+ display:inline-block;
+ padding:12px 19px;
+ border-radius:8px;
+ font-weight:bold;
+ border:0;
+ cursor:pointer;
+}
+
+.btn-gold{background:var(--gold);color:#18243b}
+.btn-white{background:white;color:var(--navy)}
+.btn-blue{background:var(--blue);color:white}
+.btn-teal{background:var(--teal);color:white}
+
+.container{
+ max-width:1120px;
+ margin:auto;
+ padding:45px 5%;
+}
+
+.section-heading{
+ text-align:center;
+ margin-bottom:30px;
+}
+
+.section-heading h2{
+ font-size:30px;
+ color:var(--navy);
+ margin-bottom:7px;
+}
+
+.section-heading p{
+ max-width:720px;
+ margin:auto;
+ color:#64748b;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+}
+
+.card{
+ background:white;
+ border-radius:13px;
+ padding:23px;
+ box-shadow:0 5px 20px rgba(20,45,80,.07);
+ border-top:4px solid var(--blue);
+}
+
+.card h3{color:var(--navy)}
+.card p{color:#59677b}
+.card.teal{border-color:var(--teal)}
+.card.gold{border-color:var(--gold)}
+.card.purple{border-color:var(--purple)}
+.card.blue{border-color:var(--blue)}
+
+.icon{font-size:30px}
+
+.small{
+ font-size:13px;
+ color:#68778c;
+}
+
+.section{scroll-margin-top:20px}
+
+.band{
+ background:#e7f3fb;
+ padding:35px 5%;
+}
+
+.band-inner{
+ max-width:1050px;
+ margin:auto;
+}
+
+.article{
+ background:white;
+ padding:25px;
+ margin-bottom:18px;
+ border-radius:12px;
+ box-shadow:0 3px 14px rgba(20,45,80,.05);
+}
+
+.article h3{color:var(--blue)}
+.article h4{color:var(--navy)}
+.article li{margin-bottom:7px}
+
+.notice{
+ background:#fff7df;
+ border-left:4px solid var(--gold);
+ padding:15px;
+ border-radius:7px;
+ margin:15px 0;
+}
+
+.tool-box{
+ background:white;
+ border-radius:12px;
+ padding:22px;
+ box-shadow:0 4px 16px rgba(20,45,80,.07);
+}
+
+label{
+ display:block;
+ font-weight:bold;
+ margin:12px 0 5px;
+}
+
+input,select{
+ width:100%;
+ padding:12px;
+ border:1px solid #ccd5e1;
+ border-radius:7px;
+ font-size:16px;
+}
+
+.result{
+ background:#e8f7f4;
+ padding:14px;
+ margin-top:14px;
+ border-radius:8px;
+ font-weight:bold;
+ color:#075d54;
+}
+
+footer{
+ background:var(--navy);
+ color:#e7eff8;
+ padding:35px 5%;
+ text-align:center;
+}
+
+footer a{color:#ffd36b}
+footer p{margin:7px}
+
+@media(max-width:650px){
+ header{align-items:flex-start}
+ nav{width:100%}
+ nav a{padding:7px;font-size:12px}
+ .hero{padding:45px 6%}
+ .container{padding:35px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div>
+  <div class="brand">Moses<span>Digital</span></div>
+  <div class="tagline">SMART TOOLS. BETTER BUSINESS.</div>
+ </div>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#tools">Free Tools</a>
+  <a href="#import-export">Import & Export</a>
+  <a href="#small-business">Small Business</a>
+  <a href="#marketing">Marketing</a>
+  <a href="#productivity">Productivity</a>
+  <a href="#store">Our Store</a>
+  <a href="#about">About</a>
+ </nav>
+</header>
+
+<main>
+
+<section class="hero section" id="home">
+ <div class="hero-inner">
+  <h1>Build Smarter. Manage Better. Grow Your Business.</h1>
+
+  <p>
+   MosesDigital helps entrepreneurs, small business owners and aspiring importers make informed decisions through practical business tools, useful learning resources and affordable digital products.
+  </p>
+
+  <div class="hero-actions">
+   <a class="btn btn-gold" href="#tools">Explore Free Tools</a>
+   <a class="btn btn-white" href="#store">Visit Our Store</a>
+  </div>
+ </div>
+</section>
+
+<section class="container">
+ <div class="section-heading">
+  <h2>Practical Resources for Business Growth</h2>
+  <p>
+   Explore tools and guidance designed to help you organise your work, understand your costs and make better business decisions.
+  </p>
+ </div>
+
+ <div class="grid">
+
+  <div class="card blue">
+   <div class="icon">🧮</div>
+   <h3>Free Business Tools</h3>
+   <p>Calculate income, expenses, selling prices and estimated import taxes.</p>
+   <a href="#tools">Explore tools →</a>
+  </div>
+
+  <div class="card teal">
+   <div class="icon">🚢</div>
+   <h3>Import & Export</h3>
+   <p>Learn about sourcing, shipping, customs procedures and international trade.</p>
+   <a href="#import-export">Explore trade guides →</a>
+  </div>
+
+  <div class="card gold">
+   <div class="icon">📊</div>
+   <h3>Small Business</h3>
+   <p>Improve financial management, pricing, stock control and customer service.</p>
+   <a href="#small-business">Learn more →</a>
+  </div>
+
+  <div class="card purple">
+   <div class="icon">🛍️</div>
+   <h3>Digital Products</h3>
+   <p>Discover practical planners, trackers and business resources.</p>
+   <a href="#store">Visit the store →</a>
+  </div>
+
+ </div>
+</section>
+
+<section class="container section" id="tools">
+ <div class="section-heading">
+  <h2>Free Business Tools</h2>
+  <p>Simple calculators to support everyday business decisions.</p>
+ </div>
+
+ <div class="grid">
+
+  <div class="tool-box">
+   <h3>💰 Income & Expense Calculator</h3>
+   <p class="small">Calculate the difference between business income and expenses.</p>
+
+   <label for="income">Total income (KSh)</label>
+   <input id="income" type="number" min="0" placeholder="e.g. 50000">
+
+   <label for="expenses">Total expenses (KSh)</label>
+   <input id="expenses" type="number" min="0" placeholder="e.g. 30000">
+
+   <button class="btn btn-blue" onclick="calculateProfit()">Calculate</button>
+
+   <div class="result" id="profitResult">Your result will appear here.</div>
+  </div>
+
+  <div class="tool-box">
+   <h3>🏷️ Cost & Selling Price Calculator</h3>
+   <p class="small">Estimate a selling price using your costs and desired markup.</p>
+
+   <label for="cost">Total product cost (KSh)</label>
+   <input id="cost" type="number" min="0" placeholder="e.g. 1000">
+
+   <label for="markup">Markup (%)</label>
+   <input id="markup" type="number" min="0" placeholder="e.g. 30">
+
+   <button class="btn btn-teal" onclick="calculatePrice()">Calculate Price</button>
+
+   <div class="result" id="priceResult">Your result will appear here.</div>
+  </div>
+
+  <div class="tool-box">
+   <h3>🚢 Import Duty & Tax Estimator</h3>
+   <p class="small">Illustrative estimate based on the rates entered. Actual charges depend on the product and current regulations.</p>
+
+   <label for="cif">CIF value (KSh)</label>
+   <input id="cif" type="number" min="0" placeholder="e.g. 100000">
+
+   <label for="dutyRate">Import duty rate (%)</label>
+   <input id="dutyRate" type="number" min="0" placeholder="e.g. 25">
+
+   <label for="exciseRate">Excise duty rate (%)</label>
+   <input id="exciseRate" type="number" min="0" placeholder="e.g. 10">
+
+   <label for="vatRate">VAT rate (%)</label>
+   <input id="vatRate" type="number" min="0" value="16">
+
+   <button class="btn btn-blue" onclick="calculateImport()">Estimate Taxes</button>
+
+   <div class="result" id="importResult">Your estimate will appear here.</div>
+  </div>
+
+ </div>
+
+ <div class="notice">
+  <strong>Important:</strong> These calculators provide general estimates, not official tax assessments or professional financial advice. Verify applicable rates, exemptions, levies and customs requirements before making a transaction.
+ </div>
+</section>
+
+<section class="band section" id="import-export">
+ <div class="band-inner">
+
+  <div class="section-heading">
+   <h2>Import & Export Learning Centre</h2>
+   <p>Understand the key stages of international trade before committing money to a shipment.</p>
+  </div>
+
+  <div class="article">
+   <h3>1. Understanding the Import Process</h3>
+
+   <p>
+    Importing involves purchasing goods from another country and bringing them into your local market. Successful importing requires planning, reliable suppliers, accurate costing and compliance with customs requirements.
+   </p>
+
+   <h4>Before placing an order:</h4>
+   <ul>
+    <li>Identify a product with genuine market demand.</li>
+    <li>Research local competitors and realistic selling prices.</li>
+    <li>Check whether the product is restricted or requires special permits.</li>
+    <li>Compare suppliers, specifications and minimum order quantities.</li>
+    <li>Calculate the complete landed cost, not just the supplier's price.</li>
+   </ul>
+  </div>
+
+  <div class="article">
+   <h3>2. Supplier Verification and Purchasing</h3>
+
+   <p>
+    A low quotation does not automatically mean a good deal. Supplier verification helps reduce the risk of fraud, poor-quality goods and delivery disputes.
+   </p>
+
+   <ul>
+    <li>Confirm the supplier's business identity and contact details.</li>
+    <li>Request product samples where practical.</li>
+    <li>Agree on specifications, quantities and packaging in writing.</li>
+    <li>Confirm production timelines and shipment responsibilities.</li>
+    <li>Use payment arrangements that provide appropriate protection.</li>
+    <li>Keep invoices, purchase orders and payment records.</li>
+   </ul>
+  </div>
+
+  <div class="article">
+   <h3>3. Shipping and Incoterms</h3>
+
+   <p>
+    International shipments may move by sea, air, road or a combination of transport methods. The best option depends on urgency, cargo size, value and destination.
+   </p>
+
+   <h4>Common shipping options:</h4>
+   <ul>
+    <li><strong>Sea freight:</strong> Often suitable for larger or heavier shipments.</li>
+    <li><strong>Air freight:</strong> Often faster and useful for smaller or urgent cargo.</li>
+    <li><strong>Road freight:</strong> Important for regional trade and cross-border movements.</li>
+    <li><strong>Insurance:</strong> Understand what risks are covered and who arranges cover.</li>
+   </ul>
+
+   <p>
+    Incoterms clarify responsibilities between buyers and sellers, including transport, delivery, costs and risk transfer. Always identify the exact Incoterm and named place in the purchase agreement.
+   </p>
+  </div>
+</div>
+</section>
+</main>
+
