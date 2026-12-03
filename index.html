@@ -1,1 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="KfvQwoyOWHTTAf-rvSZL3X5_CO4Ax1LBeCtlpO5dm70">
+<meta name="description" content="MosesDigital provides free business calculators, import and export guidance, small business education and practical digital resources.">
+<meta name="keywords" content="MosesDigital, Kenya business tools, import export Kenya, business calculator, small business management">
+<meta name="author" content="MosesDigital">
+<title>MosesDigital | Free Online Business Tools</title>
 
+<style>
+:root {
+  --navy:#102b4e;
+  --blue:#1769aa;
+  --teal:#087f8c;
+  --gold:#e9ad35;
+  --light:#f2f7fc;
+  --white:#ffffff;
+  --text:#26364a;
+  --muted:#607287;
+  --border:#dce6ef;
+  --shadow:0 5px 20px rgba(16,43,78,.09);
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.7;
+}
+
+a {
+  color:var(--blue);
+  overflow-wrap:anywhere;
+}
+
+header {
+  background:linear-gradient(120deg,var(--navy),var(--teal));
+  color:white;
+  text-align:center;
+  padding:30px 15px 22px;
+}
+
+.brand {
+  font-size:clamp(28px,5vw,42px);
+  font-weight:800;
+  letter-spacing:.5px;
+  margin:0;
+}
+
+.tagline {
+  color:#f6d88d;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin:4px 0 15px;
+}
+
+.header-description {
+  max-width:760px;
+  margin:0 auto;
+  color:#edf6ff;
+}
+
+nav {
+  background:#fff;
+  padding:12px 10px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  box-shadow:0 3px 12px rgba(0,0,0,.08);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--navy);
+  font-size:14px;
+  font-weight:bold;
+  padding:9px 13px;
+  border-radius:7px;
+}
+
+nav a:hover,
+nav a.active {
+  background:var(--teal);
+  color:white;
+}
+
+.container {
+  width:min(1120px,94%);
+  margin:auto;
+}
+
+main {
+  min-height:65vh;
+  padding:25px 0 45px;
+}
+
+.page {
+  display:none;
+}
+
+.page.active {
+  display:block;
+}
+
+.hero {
+  background:linear-gradient(120deg,#1769aa,#087f8c);
+  color:white;
+  padding:35px 25px;
+  border-radius:15px;
+  margin:10px 0 24px;
+  box-shadow:var(--shadow);
+}
+
+.hero h1 {
+  margin:0 0 10px;
+  font-size:clamp(27px,5vw,38px);
+  line-height:1.25;
+}
+
+.hero p {
+  margin:0;
+  max-width:850px;
+  color:#effaff;
+}
+
+.panel {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:24px;
+  margin:20px 0;
+  box-shadow:var(--shadow);
+}
+
+.panel h2 {
+  color:var(--navy);
+  margin-top:0;
+  border-bottom:2px solid #e9f0f7;
+  padding-bottom:10px;
+}
+
+.panel h3 {
+  color:var(--teal);
+  margin-top:23px;
+}
+
+.panel h4 {
+  color:var(--navy);
+  margin-bottom:5px;
+}
+
+.panel li {
+  margin:7px 0;
+}
+
+.notice {
+  background:#fff7e5;
+  border-left:5px solid var(--gold);
+  padding:15px 18px;
+  border-radius:7px;
+  margin:18px 0;
+}
+
+.info {
+  background:#eaf6fa;
+  border-left:5px solid var(--teal);
+  padding:15px 18px;
+  border-radius:7px;
+  margin:18px 0;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--blue);
+  color:white;
+  padding:10px 16px;
+  margin:6px 5px 6px 0;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+  border:0;
+  cursor:pointer;
+}
+
+.btn:hover {
+  background:var(--navy);
+}
+
+.btn.gold {
+  background:#b77b08;
+}
+
+.jump-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
+.jump-links a {
+  display:inline-block;
+  padding:8px 12px;
+  background:#eaf4fa;
+  color:var(--navy);
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.jump-links a:hover {
+  background:var(--teal);
+  color:white;
+}
+
+.resource-link {
+  display:block;
+  text-decoration:none;
+  background:#f5f9fc;
+  border:1px solid var(--border);
+  border-left:4px solid var(--teal);
+  border-radius:8px;
+  padding:13px 16px;
+  margin:12px 0;
+  font-weight:bold;
+}
+
+.resource-link span {
+  display:block;
+  font-weight:normal;
+  color:var(--muted);
+  font-size:14px;
+  margin-top:3px;
+}
+
+.card-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+.feature-card {
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+}
+
+.feature-card h3 {
+  color:var(--teal);
+  margin-top:0;
+}
+
+.feature-card a {
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.calculator {
+  background:#f5f9fd;
+  border:1px solid var(--border);
+  padding:20px;
+  border-radius:10px;
+  margin:18px 0;
+}
+
+.calculator label {
+  display:block;
+  font-weight:bold;
+  margin:12px 0 5px;
+}
+
+.calculator input {
+  width:100%;
+  padding:12px;
+  border:1px solid #bacbd9;
+  border-radius:7px;
+  font-size:16px;
+}
+
+.result {
+  background:#e8f6ef;
+  border-left:4px solid #238653;
+  padding:15px;
+  margin-top:15px;
+  border-radius:7px;
+  overflow-wrap:anywhere;
+}
+
+.result:empty {
+  display:none;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin:15px 0;
+}
+
+th,td {
+  border:1px solid var(--border);
+  padding:10px;
+  text-align:left;
+  vertical-align:top;
+}
+
+th {
+  background:#eaf2f8;
+  color:var(--navy);
+}
+
+footer {
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+}
+
+footer h2 {
+  margin:0;
+}
+
+footer p {
+  color:#dce9f5;
+}
+
+.footer-links {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin:20px 0;
+}
+
+.footer-links a {
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.footer-links a:hover {
+  color:#f6d88d;
+}
+
+@media(max-width:600px) {
+  nav {
+    position:relative;
+  }
+
+  nav a {
+    font-size:13px;
+    padding:8px 10px;
+  }
+
+  .panel {
+    padding:17px;
+  }
+
+  .hero {
+    padding:26px 19px;
+  }
+
+  table {
+    font-size:13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <h1 class="brand">MosesDigital</h1>
+    <p class="tagline">SMART TOOLS. BETTER BUSINESS.</p>
+    <p class="header-description">
+      Practical business tools, import and export information,
+      small business education and digital resources.
+    </p>
+  </div>
+</header>
+
+<nav>
+  <a href="#home" data-page="home">Home</a>
+  <a href="#tools" data-page="tools">Free Tools</a>
+  <a href="#import-export" data-page="import-export">Import &amp; Export</a>
+  <a href="#business" data-page="business">Small Business</a>
+  <a href="#productivity" data-page="productivity">Productivity</a>
+  <a href="#about" data-page="about">About</a>
+  <a href="#contact" data-page="contact">Contact</a>
+</nav>
+
+<main>
+<div class="container">
+
+<!-- HOME PAGE -->
+<section class="page active" id="home">
+
+  <div class="hero">
+    <h1>Welcome to MosesDigital</h1>
+    <p>
+      Explore practical online business calculators, import and export
+      guidance, small business learning resources and productivity tools.
+    </p>
+    <p style="margin-top:18px">
+      <a class="btn gold" href="#tools" data-page="tools">Explore Free Tools</a>
+      <a class="btn" href="#import-export" data-page="import-export">Trade Resources</a>
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>Explore MosesDigital</h2>
+    <p>
+      Choose a section below to access detailed information and practical
+      resources. Each section is organised separately to make the website
+      easier to navigate.
+    </p>
+
+    <div class="card-grid">
+
+      <div class="feature-card">
+        <h3>Free Business Tools</h3>
+        <p>Calculate business profit, product selling prices and estimated selected import taxes.</p>
+        <a href="#tools" data-page="tools">Open Free Tools →</a>
+      </div>
+
+      <div class="feature-card">
+        <h3>Import &amp; Export</h3>
+        <p>Learn about trade preparation, customs procedures, documentation, standards and official trade resources.</p>
+        <a href="#import-export" data-page="import-export">Explore Trade Resources →</a>
+      </div>
+
+      <div class="feature-card">
+        <h3>Small Business Academy</h3>
+        <p>Practical guidance on starting, managing, financing and growing a business.</p>
+        <a href="#business" data-page="business">Visit Business Academy →</a>
+      </div>
+
+      <div class="feature-card">
+        <h3>Productivity</h3>
+        <p>Improve planning, time management, organisation and daily work routines.</p>
+        <a href="#productivity" data-page="productivity">Explore Productivity →</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Digital Products and Resources</h2>
+    <p>
+      Explore downloadable business resources, planners, trackers and
+      practical digital products from MosesDigital.
+    </p>
+    <a class="btn" href="https://payhip.com/MosesDigital" target="_blank" rel="noopener">Visit MosesDigital Store</a>
+    <a class="btn gold" href="https://mosesdigital212.github.io/Mosesdigital-app/toolnest.html?#store" target="_blank" rel="noopener">Explore ToolNest</a>
+  </div>
+
+  <div class="panel">
+    <h2>Our Approach</h2>
+    <p>
+      We focus on practical information and tools that help visitors
+      understand business costs, organise operations, explore trade
+      opportunities and make better-informed decisions.
+    </p>
+    <p>
+      Information involving tax, customs, standards and legal compliance
+      should always be checked against the latest official guidance.
+    </p>
+  </div>
+
+</section>
+
+<!-- FREE TOOLS PAGE -->
+<section class="page" id="tools">
+
+  <div class="hero">
+    <h1>Free Online Business Tools</h1>
+    <p>
+      Use these simple calculators to estimate business performance,
+      product pricing and selected import taxes.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>1. Business Income and Expense Calculator</h2>
+    <p>
+      Enter your total business income and expenses to estimate whether
+      the business has made a profit or a loss during the period.
+    </p>
+
+    <div class="calculator">
+      <label for="income">Total Income (KSh)</label>
+      <input type="number" id="income" min="0" step="0.01" placeholder="Enter total income">
+
+      <label for="expenses">Total Expenses (KSh)</label>
+      <input type="number" id="expenses" min="0" step="0.01" placeholder="Enter total expenses">
+
+      <button class="btn" type="button" onclick="calculateBusiness()">Calculate Profit or Loss</button>
+
+      <div class="result" id="businessResult" aria-live="polite"></div>
+    </div>
+
+    <div class="info">
+      <strong>Formula:</strong> Net Profit or Loss = Total Income − Total Expenses.
+      This is a simplified calculation and does not replace formal accounts.
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>2. Product Cost and Selling Price Calculator</h2>
+    <p>
+      Estimate a selling price by adding the product cost, additional
+      costs and desired profit.
+    </p>
+
+    <div class="calculator">
+      <label for="unitCost">Product Purchase or Production Cost (KSh)</label>
+      <input type="number" id="unitCost" min="0" step="0.01" placeholder="Enter product cost">
+
+      <label for="otherCost">Additional Cost per Unit (KSh)</label>
+      <input type="number" id="otherCost" min="0" step="0.01" placeholder="Transport, packaging and other costs">
+
+      <label for="desiredProfit">Desired Profit per Unit (KSh)</label>
+      <input type="number" id="desiredProfit" min="0" step="0.01" placeholder="Enter desired profit">
+
+      <button class="btn" type="button" onclick="calculatePrice()">Calculate Selling Price</button>
+
+      <div class="result" id="priceResult" aria-live="polite"></div>
+    </div>
+
+    <div class="info">
+      <strong>Formula:</strong> Selling Price = Product Cost + Additional Cost + Desired Profit.
+      Check the market price and all relevant costs before setting your final price.
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>3. Import Duty and Tax Estimator</h2>
+    <p>
+      Estimate selected import taxes using the CIF value and the rates
+      entered by the user. Enter the applicable rates after confirming
+      the product classification and current requirements.
+    </p>
+
+    <div class="calculator">
+      <label for="cif">CIF Value (KSh)</label>
+      <input type="number" id="cif" min="0" step="0.01" placeholder="Cost, Insurance and Freight">
+
+      <label for="dutyRate">Import Duty Rate (%)</label>
+      <input type="number" id="dutyRate" min="0" step="0.01" placeholder="Enter applicable rate">
+
+      <label for="exciseRate">Excise Duty Rate (%)</label>
+      <input type="number" id="exciseRate" min="0" step="0.01" placeholder="Enter applicable rate">
+
+      <label for="vatRate">VAT Rate (%)</label>
+      <input type="number" id="vatRate" min="0" step="0.01" placeholder="Enter applicable rate">
+
+      <button class="btn" type="button" onclick="calculateImport()">Estimate Import Taxes</button>
+
+      <div class="result" id="importResult" aria-live="polite"></div>
+    </div>
+
+    <h3>Calculation method used</h3>
+    <ul>
+      <li>Import Duty = CIF × Import Duty Rate.</li>
+      <li>Excise Duty = (CIF + Import Duty) × Excise Duty Rate.</li>
+      <li>VAT = (CIF + Import Duty + Excise Duty) × VAT Rate.</li>
+      <li>Estimated Selected Taxes = Import Duty + Excise Duty + VAT.</li>
+    </ul>
+
+    <div class="notice">
+      This estimator covers only the selected components shown. It does not
+      automatically include every possible levy, fee, regulatory charge,
+      port charge, handling cost or other import expense. Actual customs
+      treatment depends on tariff classification, customs valuation,
+      applicable legislation and the goods concerned. Confirm all figures
+      with KRA or a qualified customs professional before importing.
+    </div>
+
+    <a class="btn" href="https://www.kra.go.ke/" target="_blank" rel="noopener">Verify with KRA</a>
+    <a class="btn" href="https://infotradekenya.go.ke/" target="_blank" rel="noopener">Kenya Trade Information</a>
+  </div>
+
+</section>
+
+<!-- IMPORT AND EXPORT PAGE -->
+<section class="page" id="import-export">
+
+  <div class="hero">
+    <h1>Import and Export Resource Centre</h1>
+    <p>
+      Practical trade guidance for Kenyan businesses, importers,
+      exporters, entrepreneurs and individuals exploring international trade.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>Understanding International Trade</h2>
+    <p>
+      Importing involves bringing goods into a country from another
+      country. Exporting involves supplying goods from the domestic
+      market to customers in another country.
+    </p>
+    <p>
+      International trade requires preparation beyond finding a supplier
+      or buyer. Businesses should understand product classification,
+      customs requirements, permits, standards, logistics, payment terms,
+      insurance and the full landed cost of goods.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>Explore Import and Export Topics</h2>
+    <div class="jump-links">
+      <a href="#trade-start">Getting Started</a>
+      <a href="#trade-import">Import Procedures</a>
+      <a href="#trade-export">Export Procedures</a>
+      <a href="#trade-docs">Trade Documents</a>
+      <a href="#trade-hs">HS Codes and Tariffs</a>
+      <a href="#trade-cost">Customs Value and Costs</a>
+      <a href="#trade-standards">Standards and Permits</a>
+      <a href="#trade-logistics">Shipping and Logistics</a>
+      <a href="#trade-payments">Payments and Incoterms</a>
+      <a href="#trade-suppliers">Supplier Due Diligence</a>
+      <a href="#trade-mistakes">Common Mistakes</a>
+      <a href="#trade-glossary">Trade Glossary</a>
+      <a href="#trade-links">Official Resources</a>
+    </div>
+  </div>
+
+  <div class="panel" id="trade-start">
+    <h2>1. Getting Started in Import and Export</h2>
+
+    <p>
+      Before entering international trade, identify the product,
+      target market, expected customers, regulatory requirements and
+      the complete cost of moving the goods.
+    </p>
+
+    <h3>Initial planning checklist</h3>
+    <ol>
+      <li>Identify the product and its intended use.</li>
+      <li>Research demand and competing products.</li>
+      <li>Identify potential suppliers or overseas buyers.</li>
+      <li>Check whether the product is restricted, controlled or prohibited.</li>
+      <li>Determine the correct HS tariff classification.</li>
+      <li>Check applicable duties, taxes, levies and other charges.</li>
+      <li>Confirm applicable KEBS, KEPHIS or other regulatory requirements.</li>
+      <li>Obtain shipping and insurance quotations.</li>
+      <li>Calculate the full landed cost or export delivery cost.</li>
+      <li>Agree on payment, delivery and dispute-resolution terms.</li>
+    </ol>
+
+    <h3>Assess the commercial opportunity</h3>
+    <p>
+      A product may have an attractive overseas price but become
+      uncompetitive after freight, insurance, duties, taxes, clearance,
+      storage, local transport and distribution costs are included.
+    </p>
+
+    <div class="notice">
+      Do not pay a supplier or commit to shipment until you have checked
+      the product requirements, supplier credibility, payment terms and
+      estimated landed cost.
+    </div>
+  </div>
+
+  <div class="panel" id="trade-import">
+    <h2>2. Import Procedures into Kenya</h2>
+
+    <p>
+      Import procedures depend on the nature of the goods, country of
+      origin, tariff classification and the regulatory agencies responsible
+      for the product.
+    </p>
+
+    <h3>Typical import workflow</h3>
+    <ol>
+      <li>Identify the product and obtain a detailed supplier quotation.</li>
+      <li>Confirm the HS code and applicable import requirements.</li>
+      <li>Check whether permits, licences or product approvals are required.</li>
+      <li>Confirm applicable standards and conformity requirements.</li>
+      <li>Agree on price, Incoterms, payment and delivery arrangements.</li>
+      <li>Arrange freight and appropriate insurance.</li>
+      <li>Prepare the commercial and shipping documents.</li>
+      <li>Arrange customs entry and assessment through the appropriate process.</li>
+      <li>Pay applicable taxes, duties and other assessed charges.</li>
+      <li>Complete inspection and release requirements.</li>
+      <li>Arrange collection and delivery to the final destination.</li>
+    </ol>
+
+    <h3>Before placing an order</h3>
+    <ul>
+      <li>Request a detailed pro forma invoice.</li>
+      <li>Confirm product specifications and quantities.</li>
+      <li>Check packaging, labelling and country-of-origin details.</li>
+      <li>Verify whether the goods need pre-export inspection or certification.</li>
+      <li>Confirm the importer and clearing arrangements.</li>
+      <li>Obtain an estimate of all expected charges.</li>
+    </ul>
+
+    <h3>Import costs to consider</h3>
+    <ul>
+      <li>Purchase price.</li>
+      <li>International freight.</li>
+      <li>Marine or cargo insurance.</li>
+      <li>Import duty where applicable.</li>
+      <li>Excise duty where applicable.</li>
+      <li>VAT where applicable.</li>
+      <li>Other statutory levies and fees where applicable.</li>
+      <li>Inspection, conformity and certification costs.</li>
+      <li>Port, terminal, storage and handling charges.</li>
+      <li>Customs clearing and local transport.</li>
+    </ul>
+
+    <div class="info">
+      Import requirements vary by product. Confirm the current procedure
+      through KRA, KenTrade, KEBS and the relevant regulatory authority.
+    </div>
+  </div>
+
+  <div class="panel" id="trade-export">
+    <h2>3. Export Procedures from Kenya</h2>
+
+    <p>
+      Exporters should establish the destination market's requirements
+      before accepting an order or shipping goods.
+    </p>
+
+    <h3>Export preparation</h3>
+    <ol>
+      <li>Identify the overseas market and prospective buyer.</li>
+      <li>Research demand, competition and destination-country rules.</li>
+      <li>Confirm product quality, packaging and labelling requirements.</li>
+      <li>Check whether export permits or certificates are required.</li>
+      <li>Agree on price, currency, delivery terms and payment method.</li>
+      <li>Prepare the commercial invoice and packing information.</li>
+      <li>Arrange transport and insurance where required.</li>
+      <li>Complete applicable customs and regulatory procedures.</li>
+      <li>Obtain the required proof of shipment and delivery documents.</li>
+      <li>Follow up on payment and retain transaction records.</li>
+    </ol>
+
+    <h3>Potential export product categories</h3>
+    <p>
+      Kenya exports a variety of agricultural products, manufactured
+      goods, processed foods, horticultural products and other commodities.
+      Each product category may have different quality, certification
+      and destination-market requirements.
+    </p>
+
+    <h3>Export market research</h3>
+    <ul>
+      <li>Study the destination market's import demand.</li>
+      <li>Check tariffs and non-tariff measures.</li>
+      <li>Research competing suppliers and market prices.</li>
+      <li>Confirm the buyer's business identity and payment ability.</li>
+      <li>Check labelling, packaging and product standards.</li>
+      <li>Understand the cost and reliability of transport routes.</li>
+    </ul>
+
+    <div class="notice">
+      Some products require specialised certificates, inspections,
+      phytosanitary documentation or other approvals. Check the
+      responsible authority before shipment.
+    </div>
+  </div>
+
+  <div class="panel" id="trade-docs">
+    <h2>4. Common Import and Export Documents</h2>
+
+    <p>
+      The documents required depend on the product, destination,
+      transport method, transaction and applicable regulations.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Document</th>
+          <th>Typical purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Pro forma invoice</td>
+          <td>Preliminary quotation showing the proposed goods, prices and terms.</td>
+        </tr>
+        <tr>
+          <td>Commercial invoice</td>
+          <td>Records the actual commercial transaction and value of goods.</td>
+        </tr>
+        <tr>
+          <td>Packing list</td>
+          <td>Describes packages, quantities, weights and packing details.</td>
+        </tr>
+        <tr>
+          <td>Bill of lading</td>
+          <td>Sea transport document issued in connection with carriage of goods.</td>
+        </tr>
+        <tr>
+          <td>Air waybill</td>
+          <td>Air cargo transport document.</td>
+        </tr>
+        <tr>
+          <td>Certificate of origin</td>
+          <td>Provides information about the origin of goods where required.</td>
+        </tr>
+        <tr>
+          <td>Insurance certificate</td>
+          <td>Evidence of cargo insurance where applicable.</td>
+        </tr>
+        <tr>
+          <td>Import or export permit</td>
+          <td>Authorisation required for regulated or controlled products.</td>
+        </tr>
+        <tr>
+          <td>Inspection or conformity certificate</td>
+          <td>Evidence of compliance with relevant product requirements.</td>
+        </tr>
+        <tr>
+          <td>Phytosanitary certificate</td>
+          <td>Plant-health certification for applicable plant products.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Document consistency</h3>
+    <p>
+      Check that product descriptions, quantities, weights, values,
+      consignee details, country of origin and shipping information
+      are consistent across the relevant documents.
+    </p>
+  </div>
+
+  <div class="panel" id="trade-hs">
+    <h2>5. HS Codes, Tariff Classification and Trade Duties</h2>
+
+    <p>
+      The Harmonized System (HS) is an international system used to
+      classify traded goods. Customs authorities use tariff
+      classifications to determine applicable duties and regulatory
+      requirements.
+    </p>
+
+    <h3>Why correct classification matters</h3>
+    <ul>
+      <li>It helps determine the applicable customs duty.</li>
+      <li>It helps identify product-specific import restrictions.</li>
+      <li>It supports customs declarations.</li>
+      <li>It can affect eligibility for preferential tariff treatment.</li>
+      <li>It helps determine whether additional permits or standards apply.</li>
+    </ul>
+
+    <h3>How to approach classification</h3>
+    <ol>
+      <li>Obtain the full product description.</li>
+      <li>Identify its material, composition and function.</li>
+      <li>Check the relevant HS heading and subheading.</li>
+      <li>Review the applicable national tariff schedule.</li>
+      <li>Confirm the classification with the customs authority or a qualified professional where uncertain.</li>
+    </ol>
+
+    <div class="notice">
+      Do not select an HS code based only on a supplier's description
+      or an online search result. Similar-looking products may have
+      different tariff classifications.
+    </div>
+
+    <a class="btn" href="https://www.wto.org/english/tratop_e/tariffs_e/tariffs_e.htm" target="_blank" rel="noopener">WTO Tariff Information</a>
+    <a class="btn" href="https://infotradekenya.go.ke/" target="_blank" rel="noopener">Kenya Trade Information</a>
+  </div>
+
+  <div class="panel" id="trade-cost">
+    <h2>6. Customs Value, CIF and Landed Cost</h2>
+
+    <h3>Understanding CIF</h3>
+    <p>
+      CIF generally refers to Cost, Insurance and Freight. It is commonly
+      used to describe the value of goods together with applicable
+      insurance and freight costs to the named destination port.
+    </p>
+
+    <h3>Understanding landed cost</h3>
+    <p>
+      Landed cost is the broader cost of getting goods to the point where
+      they are ready for use, sale or distribution. It may include
+      purchase price, freight, insurance, customs charges, port costs,
+      clearing fees and local transport.
+    </p>
+
+    <h3>Example cost structure</h3>
+    <ul>
+      <li>Supplier purchase price.</li>
+      <li>Freight and insurance.</li>
+      <li>Customs duty and other applicable taxes.</li>
+      <li>Inspection and regulatory costs.</li>
+      <li>Port and handling charges.</li>
+      <li>Clearing agent fees.</li>
+      <li>Local transport and storage.</li>
+    </ul>
+
+    <p>
+      Use the MosesDigital Import Duty and Tax Estimator under Free Tools
+      to calculate selected tax components using rates you enter.
+    </p>
+
+    <a class="btn" href="#tools" data-page="tools">Open Import Tax Estimator</a>
+  </div>
+
+  <div class="panel" id="trade-standards">
+    <h2>7. Standards, Product Conformity and Import Permits</h2>
+
+    <p>
+      Imported and exported products may be subject to standards,
+      inspection, certification, licensing and other regulatory controls.
+      Requirements depend on the type of goods and the destination market.
+    </p>
+
+    <h3>Kenya Bureau of Standards (KEBS)</h3>
+    <p>
+      KEBS is responsible for standards and related product quality
+      and conformity activities in Kenya. Importers should check the
+      applicable requirements before shipment, including whether
+      pre-export verification or other conformity procedures apply.
+    </p>
+
+    <a class="btn" href="https://standards.kebs.go.ke/" target="_blank" rel="noopener">KEBS Standards Portal</a>
+
+    <h3>Kenya Plant Health Inspectorate Service (KEPHIS)</h3>
+    <p>
+      Plant products, seeds and other regulated agricultural materials
+      may require phytosanitary controls, inspections or permits.
+    </p>
+
+    <a class="btn" href="https://www.kephis.org/" target="_blank" rel="noopener">KEPHIS Official Website</a>
+
+    <h3>Other regulatory checks</h3>
+    <ul>
+      <li>Confirm whether the product is prohibited or restricted.</li>
+      <li>Identify the authority responsible for the product category.</li>
+      <li>Check applicable permits and certificates.</li>
+      <li>Verify labelling and packaging rules.</li>
+      <li>Confirm whether inspection is required before shipment.</li>
+      <li>Check destination-country requirements for exports.</li>
+    </ul>
+  </div>
+
+  <div class="panel" id="trade-logistics">
+    <h2>8. International Shipping and Logistics</h2>
+
+    <p>
+      Choosing the right shipping method affects cost, transit time,
+      cargo handling and delivery reliability.
+    </p>
+
+    <h3>Sea freight</h3>
+    <p>
+      Sea freight is commonly used for larger consignments and
+      containerised cargo. Transit times, port charges, documentation
+      and handling arrangements should be confirmed before booking.
+    </p>
+
+    <h3>Air freight</h3>
+    <p>
+      Air freight may be suitable for urgent, high-value or relatively
+      lightweight shipments. It is often more expensive than sea freight.
+    </p>
+
+    <h3>Road and regional transport</h3>
+    <p>
+      Road transport is important for regional trade within East Africa
+      and for moving goods between ports, border points and inland
+      destinations.
+    </p>
+
+    <h3>Logistics planning checklist</h3>
+    <ul>
+      <li>Confirm cargo dimensions and gross weight.</li>
+      <li>Obtain quotations from reputable freight providers.</li>
+      <li>Confirm the route and expected transit time.</li>
+      <li>Check cargo insurance coverage and exclusions.</li>
+      <li>Understand destination port and handling charges.</li>
+      <li>Confirm who is responsible for customs clearance.</li>
+      <li>Track shipment milestones and retain documents.</li>
+    </ul>
+  </div>
+
+  <div class="panel" id="trade-payments">
+    <h2>9. International Payments and Incoterms</h2>
+
+    <h3>Common payment methods</h3>
+    <ul>
+      <li><strong>Advance payment:</strong> Payment is made before shipment, subject to agreed terms.</li>
+      <li><strong>Open account:</strong> Payment is made after delivery or within an agreed credit period.</li>
+      <li><strong>Documentary collection:</strong> Banks handle documents according to collection instructions.</li>
+      <li><strong>Letter of credit:</strong> A bank undertakes payment subject to the terms and compliant documents of the credit.</li>
+    </ul>
+
+    <p>
+      Each method has different costs, risks and documentary requirements.
+      Businesses should assess counterparty credibility and banking
+      arrangements before committing.
+    </p>
+
+    <h3>Incoterms</h3>
+    <p>
+      Incoterms are internationally recognised trade terms that allocate
+      specified responsibilities, costs and risks between buyers and
+      sellers in a sale of goods.
+    </p>
+
+    <ul>
+      <li><strong>EXW:</strong> Ex Works.</li>
+      <li><strong>FCA:</strong> Free Carrier.</li>
+      <li><strong>FOB:</strong> Free on Board, for applicable sea and inland waterway transport.</li>
+      <li><strong>CFR:</strong> Cost and Freight, for applicable sea and inland waterway transport.</li>
+      <li><strong>CIF:</strong> Cost, Insurance and Freight, for applicable sea and inland waterway transport.</li>
+      <li><strong>CPT:</strong> Carriage Paid To.</li>
+      <li><strong>CIP:</strong> Carriage and Insurance Paid To.</li>
+      <li><strong>DAP:</strong> Delivered at Place.</li>
+      <li><strong>DPU:</strong> Delivered at Place Unloaded.</li>
+      <li><strong>DDP:</strong> Delivered Duty Paid.</li>
+    </ul>
+
+    <div class="notice">
+      Always specify the applicable Incoterms edition and named place or
+      port in the contract. Incoterms do not replace the full sale
+      agreement or determine every aspect of ownership and payment.
+    </div>
+
+    <a class="btn" href="https://iccwbo.org/business-solutions/incoterms-rules/" target="_blank" rel="noopener">International Chamber of Commerce — Incoterms</a>
+  </div>
+
+  <div class="panel" id="trade-suppliers">
+    <h2>10. Supplier and Buyer Due Diligence</h2>
+
+    <p>
+      International transactions can expose businesses to fraud,
+      poor-quality goods, payment disputes and delivery problems.
+    </p>
+
+    <h3>Supplier checks</h3>
+    <ul>
+      <li>Verify the company's registered identity.</li>
+      <li>Check its physical address and business contact details.</li>
+      <li>Request references and relevant business credentials.</li>
+      <li>Ask for product samples where practical.</li>
+      <li>Confirm product specifications in writing.</li>
+      <li>Use independently verified payment details.</li>
+      <li>Check inspection and dispute-resolution arrangements.</li>
+    </ul>
+
+    <h3>Buyer checks for exporters</h3>
+    <ul>
+      <li>Verify the buyer's company identity.</li>
+      <li>Assess payment history and creditworthiness.</li>
+      <li>Confirm delivery and acceptance requirements.</li>
+      <li>Use clear written contracts.</li>
+      <li>Agree on payment security and dispute procedures.</li>
+    </ul>
+  </div>
+
+  <div class="panel" id="trade-mistakes">
+    <h2>11. Common Import and Export Mistakes</h2>
+
+    <ul>
+      <li>Using an incorrect HS code.</li>
+      <li>Ignoring product permits and standards.</li>
+      <li>Underestimating freight and destination charges.</li>
+      <li>Paying an unverified supplier.</li>
+      <li>Failing to confirm the quality and specifications of goods.</li>
+      <li>Using unclear delivery and payment terms.</li>
+      <li>Submitting inconsistent shipping documents.</li>
+      <li>Ignoring currency exchange risk.</li>
+      <li>Failing to insure cargo appropriately.</li>
+      <li>Assuming all goods have the same tax treatment.</li>
+    </ul>
+
+    <p>
+      Good preparation, reliable documentation and early verification
+      can reduce avoidable delays and financial losses.
+    </p>
+  </div>
+
+  <div class="panel" id="trade-glossary">
+    <h2>12. Import and Export Glossary</h2>
+
+    <table>
+      <thead>
+        <tr><th>Term</th><th>Meaning</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Importer</td><td>A person or business bringing goods into a country.</td></tr>
+        <tr><td>Exporter</td><td>A person or business sending goods to another country.</td></tr>
+        <tr><td>HS Code</td><td>Harmonized System classification code for traded goods.</td></tr>
+        <tr><td>CIF</td><td>Cost, Insurance and Freight.</td></tr>
+        <tr><td>FOB</td><td>Free on Board.</td></tr>
+        <tr><td>Customs value</td><td>Value determined under applicable customs valuation rules.</td></tr>
+        <tr><td>Freight</td><td>Charge for transporting goods.</td></tr>
+        <tr><td>Consignee</td><td>Person or entity to whom goods are consigned.</td></tr>
+        <tr><td>Shipper</td><td>Person or entity arranging or sending the shipment.</td></tr>
+        <tr><td>Bill of lading</td><td>Sea transport document associated with carriage of goods.</td></tr>
+        <tr><td>Phytosanitary certificate</td><td>Plant-health certificate for applicable regulated products.</td></tr>
+        <tr><td>Landed cost</td><td>Total cost of bringing goods to the required destination or point of use.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="panel" id="trade-links">
+    <h2>13. Official Import and Export Resources</h2>
+
+    <a class="resource-link" href="https://infotradekenya.go.ke/" target="_blank" rel="noopener">
+      InfoTrade Kenya
+      <span>Trade procedures, import and export requirements, documents and regulatory information.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.kentrade.go.ke/" target="_blank" rel="noopener">
+      Kenya Trade Network Agency (KenTrade)
+      <span>National trade facilitation and electronic single-window information.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.kra.go.ke/" target="_blank" rel="noopener">
+      Kenya Revenue Authority
+      <span>Customs procedures, tax information and customs services.</span>
+    </a>
+
+    <a class="resource-link" href="https://standards.kebs.go.ke/" target="_blank" rel="noopener">
+      KEBS Standards Portal
+      <span>Standards information and product conformity resources.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.kephis.org/" target="_blank" rel="noopener">
+      Kenya Plant Health Inspectorate Service
+      <span>Plant health, phytosanitary controls and agricultural product requirements.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.trade.gov/" target="_blank" rel="noopener">
+      International Trade Administration
+      <span>International market and trade information.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.wto.org/" target="_blank" rel="noopener">
+      World Trade Organization
+      <span>International trade rules, agreements and trade policy information.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.intracen.org/" target="_blank" rel="noopener">
+      International Trade Centre
+      <span>Trade intelligence, export development and market research resources.</span>
+    </a>
+
+    <a class="resource-link" href="https://www.icc.org/" target="_blank" rel="noopener">
+      International Chamber of Commerce
+      <span>International commercial guidance and trade rules information.</span>
+    </a>
+  </div>
+
+  <div class="panel">
+    <h2>Important Trade Information Disclaimer</h2>
+    <p>
+      This section provides general educational information. Import and
+      export requirements, taxes, tariffs, permits and standards may
+      change and depend on the specific goods and transaction.
+    </p>
+    <p>
+      Always verify current requirements with the responsible government
+      authority and qualified professionals before making trade
+      commitments.
+    </p>
+  </div>
+
+</section>
