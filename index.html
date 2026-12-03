@@ -1,1 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="KfvQwoyOWHTTAf-rvSZL3X5_CO4Ax1LBeCtlpO5dm70">
+<meta name="description" content="Free online business calculators, import and export guides, small business management and productivity resources from MosesDigital.">
+<meta name="keywords" content="free business calculator, Kenya business tools, import export guide, pricing calculator, small business">
+<meta name="author" content="MosesDigital">
 
+<title>MosesDigital | Free Online Business Tools</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #263746;
+  background: #f5f8fb;
+}
+
+header {
+  background: #123b5d;
+  color: white;
+  padding: 28px 15px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+header p {
+  color: #dceaf5;
+}
+
+nav {
+  background: #0c2941;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #f4c95d;
+}
+
+.hero {
+  background: #e6f0f7;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.hero h2 {
+  color: #123b5d;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 18px;
+}
+
+section {
+  background: white;
+  margin: 22px 0;
+  padding: 26px;
+  border-radius: 9px;
+  box-shadow: 0 2px 9px rgba(0,0,0,0.06);
+  scroll-margin-top: 15px;
+}
+
+section h2 {
+  color: #123b5d;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e4edf4;
+  padding-bottom: 10px;
+}
+
+h3 {
+  color: #174f73;
+  margin: 20px 0 8px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+ul, ol {
+  padding-left: 23px;
+  margin: 10px 0 18px;
+}
+
+li {
+  margin-bottom: 7px;
+}
+
+a {
+  color: #12659a;
+}
+
+.tool-card {
+  background: #f1f6fa;
+  border-left: 4px solid #2879a9;
+  padding: 18px;
+  margin: 18px 0;
+  border-radius: 6px;
+}
+
+.tool-card h3 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbcbd7;
+  border-radius: 5px;
+  font-size: 16px;
+  background: white;
+}
+
+button {
+  background: #123b5d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 13px 18px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+}
+
+button:hover {
+  background: #21658e;
+}
+
+.result {
+  background: #e6f0f7;
+  padding: 17px;
+  margin-top: 18px;
+  border-radius: 6px;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.calculator-grid > div {
+  min-width: 0;
+}
+
+.calculator-note {
+  font-size: 14px;
+  color: #526575;
+  margin-top: 8px;
+}
+
+footer {
+  background: #0c2941;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer a {
+  color: #dceaf5;
+  display: inline-block;
+  margin: 5px;
+}
+
+.small {
+  font-size: 13px;
+  color: #dceaf5;
+  margin-top: 10px;
+}
+
+@media(max-width:600px) {
+  header h1 {
+    font-size: 27px;
+  }
+
+  nav a {
+    padding: 7px 9px;
+    font-size: 13px;
+  }
+
+  section {
+    padding: 19px;
+  }
+
+  .hero h2 {
+    font-size: 23px;
+  }
+
+  .calculator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  button {
+    padding: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MosesDigital</h1>
+  <p>Free Online Tools and Resources</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#tools">Tools</a>
+  <a href="#import-export">Import &amp; Export</a>
+  <a href="#business">Business</a>
+  <a href="#productivity">Productivity</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<div class="hero" id="home">
+  <h2>Welcome to MosesDigital</h2>
+  <p>
+    Your practical online resource for free business tools,
+    financial calculations, international trade information,
+    small business management and productivity resources.
+  </p>
+</div>
+
+<div class="container">
+
+<!-- BUSINESS CALCULATORS -->
+<section id="tools">
+  <h2>Free Online Business Tools</h2>
+
+  <p>
+    Use our free calculators to understand business costs,
+    manage finances, estimate profits and make better decisions.
+  </p>
+
+  <!-- CALCULATOR 1 -->
+  <div class="tool-card">
+    <h3>Business Income &amp; Expense Calculator</h3>
+
+    <p>
+      Calculate your total income, expenses, net profit or loss,
+      and profit margin.
+    </p>
+
+    <label for="income">Total Business Income (KSh)</label>
+    <input type="number" id="income" min="0" step="0.01"
+    placeholder="Enter total income">
+
+    <label for="expenses">Total Business Expenses (KSh)</label>
+    <input type="number" id="expenses" min="0" step="0.01"
+    placeholder="Enter total expenses">
+
+    <button type="button" onclick="calculateBusiness()">
+      Calculate Income &amp; Expenses
+    </button>
+
+    <div class="result" id="results" aria-live="polite">
+      Your business results will appear here.
+    </div>
+  </div>
+
+  <!-- CALCULATOR 2 -->
+  <div class="tool-card">
+    <h3>Business Cost &amp; Pricing Calculator</h3>
+
+    <p>
+      Calculate total costs, unit cost, recommended selling price,
+      projected sales and expected profit.
+    </p>
+
+    <label for="md-product">Product or Business Item</label>
+    <input type="text" id="md-product" placeholder="e.g. Shoes, bags, electronics">
+
+    <label for="md-quantity">Number of Units</label>
+    <input type="number" id="md-quantity" min="1" step="1" value="1">
+
+    <div class="calculator-grid">
+      <div>
+        <label for="md-purchase">Purchase / Production Cost (KSh)</label>
+        <input type="number" id="md-purchase" min="0" step="0.01" value="0">
+      </div>
+
+      <div>
+        <label for="md-transport">Transport / Shipping (KSh)</label>
+        <input type="number" id="md-transport" min="0" step="0.01" value="0">
+      </div>
+
+      <div>
+        <label for="md-packaging">Packaging Cost (KSh)</label>
+        <input type="number" id="md-packaging" min="0" step="0.01" value="0">
+      </div>
+
+      <div>
+        <label for="md-labour">Labour Cost (KSh)</label>
+        <input type="number" id="md-labour" min="0" step="0.01" value="0">
+      </div>
+
+      <div>
+        <label for="md-other">Taxes &amp; Other Charges (KSh)</label>
+        <input type="number" id="md-other" min="0" step="0.01" value="0">
+      </div>
+
+      <div>
+        <label for="md-overheads">Business Overheads (KSh)</label>
+        <input type="number" id="md-overheads" min="0" step="0.01" value="0">
+      </div>
+
+      <div>
+        <label for="md-markup">Desired Markup (%)</label>
+        <input type="number" id="md-markup" min="0" step="0.01" value="30">
+      </div>
+    </div>
+
+    <p class="calculator-note">
+      Markup is calculated on your cost, not on your selling price.
+    </p>
+
+    <button type="button" onclick="mdCalculateCost()">
+      Calculate Cost &amp; Selling Price
+    </button>
+
+    <div class="result" id="md-cost-results" aria-live="polite">
+      Your cost and pricing results will appear here.
+    </div>
+  </div>
+</section>
+
+<!-- IMPORT EXPORT -->
+<section id="import-export">
+  <h2>Import &amp; Export Resources</h2>
+
+  <p>
+    Learn the basics of international trade and discover useful
+    information for importing and exporting products between
+    Kenya, Africa and global markets.
+  </p>
+
+  <h3>1. How to Start an Import Business</h3>
+  <ol>
+    <li>Identify products with market demand.</li>
+    <li>Research reliable international suppliers.</li>
+    <li>Compare supplier prices and shipping costs.</li>
+    <li>Confirm import permits and regulatory requirements.</li>
+    <li>Calculate the complete landed cost.</li>
+    <li>Arrange shipping and customs clearance.</li>
+    <li>Plan distribution and sales.</li>
+  </ol>
+
+  <h3>2. Essential Import Documents</h3>
+  <ul>
+    <li>Commercial invoice.</li>
+    <li>Packing list.</li>
+    <li>Bill of Lading or Airway Bill.</li>
+    <li>Import Declaration Form, where applicable.</li>
+    <li>Certificate of Origin, where required.</li>
+    <li>Certificate of Conformity, where applicable.</li>
+    <li>Relevant import permits and licences.</li>
+    <li>Customs declaration documents.</li>
+  </ul>
+
+  <h3>3. Customs Clearance</h3>
+  <p>
+    Customs clearance involves submitting required documentation,
+    correctly classifying goods, assessing applicable taxes and
+    duties, and obtaining customs release. Importers can engage
+    licensed customs agents to assist with the process.
+  </p>
+
+  <h3>4. Exporting Goods from Kenya</h3>
+  <ol>
+    <li>Identify a suitable export market.</li>
+    <li>Research destination-country requirements.</li>
+    <li>Identify buyers and agree on commercial terms.</li>
+    <li>Prepare invoices and packing documentation.</li>
+    <li>Obtain applicable export permits and certificates.</li>
+    <li>Arrange transport, insurance and customs procedures.</li>
+  </ol>
+
+  <h3>5. Understanding Landed Costs</h3>
+  <p>
+    Landed cost is the total cost of getting imported goods
+    to their intended destination.
+  </p>
+
+  <ul>
+    <li>Purchase price.</li>
+    <li>International freight.</li>
+    <li>Insurance.</li>
+    <li>Customs duties.</li>
+    <li>Applicable taxes and levies.</li>
+    <li>Clearing and handling charges.</li>
+    <li>Local transportation.</li>
+  </ul>
+
+  <h3>6. Avoiding Import Business Risks</h3>
+  <ul>
+    <li>Verify suppliers before making payments.</li>
+    <li>Request samples where practical.</li>
+    <li>Confirm product specifications.</li>
+    <li>Understand international payment terms.</li>
+    <li>Check shipping and insurance arrangements.</li>
+    <li>Confirm regulatory requirements before shipment.</li>
+  </ul>
+
+  <h3>7. Useful Official Trade Resources</h3>
+  <ul>
+    <li><a href="https://www.kra.go.ke/" target="_blank" rel="noopener">Kenya Revenue Authority (KRA)</a></li>
+    <li><a href="https://www.kentrade.go.ke/" target="_blank" rel="noopener">KenTrade</a></li>
+    <li><a href="https://standards.kebs.go.ke/" target="_blank" rel="noopener">Kenya Bureau of Standards (KEBS) – Standards Information System</a></li>
+    <li><a href="https://www.kephis.go.ke/" target="_blank" rel="noopener">KEPHIS</a></li>
+  </ul>
+
+  <p>
+    <strong>MosesDigital Tip:</strong>
+    Always verify applicable regulations, product classification
+    and taxes before committing to an international purchase.
+  </p>
+</section>
