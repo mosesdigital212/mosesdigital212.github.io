@@ -1,1 +1,618 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NOVARIS GLOBAL PARTNERS provides import and export consultancy, business education, digital products, practical tools and business resources.">
+<meta name="keywords" content="Import Export Consultancy, International Trade, Business Academy, Business Tools, Digital Solutions, Kenya, Africa">
+<meta name="author" content="NOVARIS GLOBAL PARTNERS">
+<title>NOVARIS GLOBAL PARTNERS | Trade. Expertise. Digital Solutions.</title>
+
+<style>
+:root {
+ --navy:#10243a;
+ --navy2:#173b5e;
+ --teal:#087f82;
+ --teal-light:#e8f5f4;
+ --gold:#c69b42;
+ --white:#ffffff;
+ --light:#f4f7fa;
+ --text:#263746;
+ --muted:#657585;
+ --border:#dce4eb;
+ --shadow:0 8px 25px rgba(16,36,58,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--white);color:var(--text);line-height:1.7}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.site-header{background:var(--navy);color:var(--white);position:sticky;top:0;z-index:1000;box-shadow:0 3px 15px rgba(0,0,0,.15)}
+.header-inner{max-width:1200px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;flex-direction:column;line-height:1.25}
+.brand-name{font-size:21px;font-weight:800;letter-spacing:1px;color:var(--white)}
+.brand-tagline{font-size:11px;color:#e3c477;letter-spacing:1.3px;margin-top:4px}
+.main-nav{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+.main-nav a{color:#fff;font-size:13px;font-weight:600;padding:8px 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a.active{color:#e3c477;border-bottom-color:var(--gold);text-decoration:none}
+.menu-toggle{display:none;background:transparent;color:white;border:1px solid rgba(255,255,255,.4);border-radius:6px;padding:7px 11px}
+.site-page{display:none;min-height:65vh}
+.site-page.active{display:block}
+.container{max-width:1160px;margin:auto;padding:55px 22px}
+.hero{background:linear-gradient(125deg,#10243a 0%,#173b5e 65%,#087f82 100%);color:#fff;padding:90px 22px}
+.hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:45px}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800;margin-bottom:12px}
+.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.15;margin-bottom:20px}
+.hero p{color:#e4edf4;font-size:17px;max-width:720px;margin-bottom:25px}
+.hero-panel{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:27px}
+.hero-panel h3{color:#e3c477;margin-bottom:12px}
+.hero-panel ul{padding-left:20px}
+.hero-panel li{margin-bottom:8px}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:0;padding:12px 20px;border-radius:6px;font-weight:700;margin:5px 7px 5px 0}
+.btn:hover{background:#06696b;color:white;text-decoration:none}
+.btn-gold{background:var(--gold);color:#14283b}
+.btn-gold:hover{background:#b4862f;color:#14283b}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.65);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+.section-heading{max-width:850px;margin:0 auto 35px;text-align:center}
+.section-heading h2{font-size:clamp(27px,4vw,37px);color:var(--navy);line-height:1.25;margin-bottom:13px}
+.section-heading p{color:var(--muted)}
+.alt{background:var(--light)}
+.content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card,.content-card,.tool-card,.topic-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:24px;box-shadow:var(--shadow)}
+.content-card h3,.card h3,.tool-card h3,.topic-card h3{color:var(--navy);margin-bottom:12px;font-size:19px}
+.content-card p,.card p,.tool-card p{margin-bottom:12px}
+.content-card ul,.card ul{padding-left:21px;margin:12px 0}
+.content-card li,.card li{margin-bottom:7px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feature-card{border:1px solid var(--border);border-top:4px solid var(--teal);border-radius:9px;padding:23px;background:#fff;box-shadow:var(--shadow)}
+.feature-card h3{color:var(--navy);margin-bottom:10px}
+.feature-card p{color:var(--muted)}
+.topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:35px}
+.topic-link{display:block;padding:15px 18px;background:#fff;border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:7px;color:var(--navy);font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.03)}
+.topic-link:hover{background:var(--teal-light);text-decoration:none}
+.topic-section{background:#fff;border:1px solid var(--border);border-radius:10px;padding:27px;margin:22px 0;box-shadow:var(--shadow);scroll-margin-top:100px}
+.topic-section h2{color:var(--navy);font-size:24px;margin-bottom:14px}
+.topic-section h3{color:var(--teal);margin:20px 0 8px}
+.topic-section p{margin-bottom:12px}
+.topic-section ul,.topic-section ol{padding-left:23px;margin:10px 0 15px}
+.topic-section li{margin-bottom:7px}
+.notice{background:var(--teal-light);border-left:4px solid var(--teal);padding:16px 19px;margin:18px 0;border-radius:5px}
+.warning{background:#fff7e8;border-left:4px solid var(--gold);padding:16px 19px;margin:18px 0;border-radius:5px}
+.table-wrap{overflow-x:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{border:1px solid var(--border);padding:11px 13px;text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff}
+tr:nth-child(even){background:#f7f9fb}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.form-group{margin-bottom:15px}
+.form-group.full{grid-column:1/-1}
+.form-group label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+.form-group input,.form-group textarea,.form-group select,.tool-card input{width:100%;border:1px solid var(--border);padding:12px;border-radius:6px;font:inherit;background:#fff}
+.form-group textarea{min-height:130px;resize:vertical}
+.result{background:var(--teal-light);border:1px solid #c6e5e2;border-radius:7px;padding:15px;margin-top:15px;font-weight:700;color:var(--navy)}
+.small-note{font-size:13px;color:var(--muted)}
+footer{background:var(--navy);color:#dce6ee;padding:38px 22px 20px}
+.footer-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h3,footer h4{color:#fff;margin-bottom:12px}
+footer a{color:#e3c477;display:block;margin:5px 0}
+.footer-bottom{max-width:1160px;margin:25px auto 0;border-top:1px solid rgba(255,255,255,.2);padding-top:15px;font-size:13px;text-align:center}
+.back-top{position:fixed;right:18px;bottom:18px;z-index:900;border:0;border-radius:50%;width:45px;height:45px;background:var(--teal);color:#fff;font-size:21px;box-shadow:var(--shadow)}
+@media(max-width:900px){
+ .main-nav{gap:10px}
+ .main-nav a{font-size:12px}
+ .hero-inner{grid-template-columns:1fr}
+ .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .header-inner{flex-wrap:wrap}
+ .menu-toggle{display:block}
+ .main-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0}
+ .main-nav.open{display:flex}
+ .main-nav a{width:100%;padding:7px 0}
+ .container{padding:38px 17px}
+ .hero{padding:60px 18px}
+ .content-grid,.feature-grid,.topic-list,.form-grid,.footer-inner{grid-template-columns:1fr}
+ .form-group.full{grid-column:auto}
+ .brand-name{font-size:18px}
+ .hero h1{font-size:35px}
+}
+@media print{
+ .site-header,footer,.back-top,.btn{display:none!important}
+ .site-page{display:block!important}
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="#home">
+   <span class="brand-name">NOVARIS GLOBAL PARTNERS</span>
+   <span class="brand-tagline">TRADE. EXPERTISE. DIGITAL SOLUTIONS.</span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰ Menu</button>
+  <nav class="main-nav" id="mainNav">
+   <a href="#home" data-page="home">Home</a>
+   <a href="#services" data-page="services">Services</a>
+   <a href="#tools" data-page="tools">Free Tools</a>
+   <a href="#trade" data-page="trade">Trade Centre</a>
+   <a href="#business" data-page="business">Business Academy</a>
+   <a href="#productivity" data-page="productivity">Productivity</a>
+   <a href="#resources" data-page="resources">Resources</a>
+   <a href="#consultancy" data-page="consultancy">Consultancy</a>
+   <a href="#digital" data-page="digital">Digital Store</a>
+   <a href="#about" data-page="about">About</a>
+   <a href="#contact" data-page="contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<!-- HOME PAGE -->
+<section class="site-page active" id="home">
+ <div class="hero">
+  <div class="hero-inner">
+   <div>
+    <div class="eyebrow">Your Partner in Trade and Business Development</div>
+    <h1>Connecting Businesses to Opportunities Beyond Borders</h1>
+    <p>NOVARIS GLOBAL PARTNERS supports entrepreneurs, importers, exporters and growing businesses through practical trade expertise, business education, digital tools and business solutions.</p>
+    <a class="btn btn-gold" href="#consultancy">Explore Our Consultancy</a>
+    <a class="btn btn-outline" href="#trade">Explore Trade Centre</a>
+   </div>
+   <div class="hero-panel">
+    <h3>What We Bring Together</h3>
+    <ul>
+     <li>Import and export consultancy.</li>
+     <li>International trade knowledge and resources.</li>
+     <li>Small business education and practical guidance.</li>
+     <li>Digital products and business tools.</li>
+     <li>Business resources and digital solutions.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Welcome to Novaris</div>
+   <h2>Trade. Expertise. Digital Solutions.</h2>
+   <p>We bring together trade knowledge, practical business guidance and accessible digital resources to help businesses make informed decisions, improve operations and explore growth opportunities.</p>
+  </div>
+  <div class="feature-grid">
+   <article class="feature-card">
+    <h3>Import and Export Consultancy</h3>
+    <p>Practical support and guidance covering international sourcing, supplier evaluation, documentation, customs procedures, shipping, compliance and landed-cost considerations.</p>
+    <a href="#consultancy">Explore consultancy →</a>
+   </article>
+   <article class="feature-card">
+    <h3>Business Education</h3>
+    <p>Structured learning resources covering business establishment, planning, financial management, pricing, marketing, customer service and sustainable growth.</p>
+    <a href="#business">Visit Business Academy →</a>
+   </article>
+   <article class="feature-card">
+    <h3>Digital Products and Tools</h3>
+    <p>Useful digital resources, downloadable business materials, planners, trackers and practical tools designed to support everyday business activities.</p>
+    <a href="#digital">Explore Digital Solutions →</a>
+   </article>
+  </div>
+ </div>
+
+ <div class="alt">
+  <div class="container">
+   <div class="section-heading">
+    <div class="eyebrow">Our Approach</div>
+    <h2>Practical Knowledge for Real Business Decisions</h2>
+    <p>Successful business development requires more than ideas. It requires research, preparation, sound decisions, reliable information and consistent execution.</p>
+   </div>
+   <div class="content-grid">
+    <article class="content-card">
+     <h3>Understand Before You Invest</h3>
+     <p>Research products, markets, suppliers, customers, competition and regulatory requirements before committing business resources. Preparation helps identify risks and avoid preventable losses.</p>
+    </article>
+    <article class="content-card">
+     <h3>Manage Costs and Operations</h3>
+     <p>Understand the full cost of doing business, maintain accurate records, review pricing and monitor performance. Good management supports better financial control.</p>
+    </article>
+    <article class="content-card">
+     <h3>Build Knowledge and Capacity</h3>
+     <p>Develop practical skills in business management, international trade, digital productivity and customer relations. Continuous learning strengthens decision-making.</p>
+    </article>
+    <article class="content-card">
+     <h3>Use Digital Solutions Effectively</h3>
+     <p>Adopt suitable digital tools to organise information, improve efficiency, communicate with customers and support business processes.</p>
+    </article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES PAGE -->
+<section class="site-page" id="services">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">What We Do</div>
+   <h2>Our Services and Areas of Focus</h2>
+   <p>NOVARIS GLOBAL PARTNERS combines import and export expertise with business resources and digital solutions. Our focus is on practical information and support that helps businesses understand their options and plan their next steps.</p>
+  </div>
+  <div class="content-grid">
+   <article class="content-card">
+    <h3>1. Import Consultancy</h3>
+    <p>Guidance for individuals and businesses planning to source goods internationally. Topics include product research, supplier verification, quotations, shipping arrangements, customs documentation and import cost planning.</p>
+    <ul>
+     <li>Understanding the import process.</li>
+     <li>Supplier and product evaluation.</li>
+     <li>Shipping and freight considerations.</li>
+     <li>Customs procedures and documentation.</li>
+     <li>Import duty, tax and landed-cost planning.</li>
+    </ul>
+    <a href="#consultancy">Learn about consultancy →</a>
+   </article>
+   <article class="content-card">
+    <h3>2. Export Consultancy</h3>
+    <p>Practical information for businesses interested in selling goods to overseas markets. Export preparation involves product suitability, market research, buyer identification, pricing, documentation and regulatory compliance.</p>
+    <ul>
+     <li>Export readiness assessment.</li>
+     <li>Market and buyer research.</li>
+     <li>Export documentation preparation guidance.</li>
+     <li>Logistics and delivery considerations.</li>
+     <li>Understanding destination-market requirements.</li>
+    </ul>
+    <a href="#consultancy">Learn about consultancy →</a>
+   </article>
+   <article class="content-card">
+    <h3>3. Business Resources and Education</h3>
+    <p>Access practical learning materials and information to help entrepreneurs establish, organise, manage and develop their businesses.</p>
+    <ul>
+     <li>Business planning and strategy.</li>
+     <li>Financial management and record keeping.</li>
+     <li>Pricing and profitability.</li>
+     <li>Marketing and customer development.</li>
+     <li>Business operations and growth.</li>
+    </ul>
+    <a href="#business">Visit Business Academy →</a>
+   </article>
+   <article class="content-card">
+    <h3>4. Digital Products and Business Tools</h3>
+    <p>Digital resources designed to make everyday business tasks easier, improve organisation and support planning, monitoring and decision-making.</p>
+    <ul>
+     <li>Business management resources.</li>
+     <li>Financial planning and tracking materials.</li>
+     <li>Templates, planners and checklists.</li>
+     <li>Productivity resources.</li>
+     <li>Online business tools.</li>
+    </ul>
+    <a href="#digital">Explore digital solutions →</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- FREE BUSINESS TOOLS -->
+<section class="site-page" id="tools">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Free Business Tools</div>
+   <h2>Simple Calculators for Better Business Decisions</h2>
+   <p>Use these basic calculators to estimate profitability, selling prices and import costs. Results are estimates and should be checked against actual transaction details and applicable regulations.</p>
+  </div>
+  <div class="content-grid">
+   <div class="tool-card">
+    <h3>1. Profit Calculator</h3>
+    <p>Calculate the difference between your total sales revenue and total costs.</p>
+    <div class="form-group">
+     <label for="salesAmount">Total Sales / Revenue (KSh)</label>
+     <input type="number" id="salesAmount" min="0" step="0.01" placeholder="Enter sales amount">
+    </div>
+    <div class="form-group">
+     <label for="costAmount">Total Costs (KSh)</label>
+     <input type="number" id="costAmount" min="0" step="0.01" placeholder="Enter total costs">
+    </div>
+    <button class="btn" type="button" onclick="calculateProfit()">Calculate Profit</button>
+    <div class="result" id="profitResult" aria-live="polite">Your result will appear here.</div>
+   </div>
+
+   <div class="tool-card">
+    <h3>2. Selling Price Calculator</h3>
+    <p>Estimate a selling price using your unit cost and desired markup percentage.</p>
+    <div class="form-group">
+     <label for="unitCost">Unit Cost (KSh)</label>
+     <input type="number" id="unitCost" min="0" step="0.01" placeholder="Enter unit cost">
+    </div>
+    <div class="form-group">
+     <label for="markup">Markup Percentage (%)</label>
+     <input type="number" id="markup" min="0" step="0.01" placeholder="Enter markup percentage">
+    </div>
+    <button class="btn" type="button" onclick="calculatePrice()">Calculate Selling Price</button>
+    <div class="result" id="priceResult" aria-live="polite">Your result will appear here.</div>
+   </div>
+
+   <div class="tool-card">
+    <h3>3. Import Duty and Tax Estimator</h3>
+    <p>Estimate import charges using a simplified calculation based on the CIF value and rates entered.</p>
+    <div class="form-group">
+     <label for="cifValue">CIF Value (KSh)</label>
+     <input type="number" id="cifValue" min="0" step="0.01" placeholder="Enter CIF value">
+    </div>
+    <div class="form-group">
+     <label for="dutyRate">Import Duty Rate (%)</label>
+     <input type="number" id="dutyRate" min="0" step="0.01" placeholder="Enter duty rate">
+    </div>
+    <div class="form-group">
+     <label for="exciseRate">Excise Duty Rate (%)</label>
+     <input type="number" id="exciseRate" min="0" step="0.01" value="0">
+    </div>
+    <div class="form-group">
+     <label for="vatRate">VAT Rate (%)</label>
+     <input type="number" id="vatRate" min="0" step="0.01" value="16">
+    </div>
+    <button class="btn" type="button" onclick="calculateImportTax()">Estimate Import Taxes</button>
+    <div class="result" id="taxResult" aria-live="polite">Your estimate will appear here.</div>
+    <p class="small-note">This is a simplified estimator, not an official customs assessment. Actual charges may include other applicable levies, fees, exemptions and product-specific rules.</p>
+   </div>
+
+   <div class="tool-card">
+    <h3>4. Business Planning Checklist</h3>
+    <p>Use this checklist as a starting point when preparing to launch or improve a business.</p>
+    <ul>
+     <li>Identify the product or service.</li>
+     <li>Research the target customers.</li>
+     <li>Study competitors and market prices.</li>
+     <li>Calculate startup and operating costs.</li>
+     <li>Determine a suitable selling price.</li>
+     <li>Check registration and licensing requirements.</li>
+     <li>Prepare a marketing plan.</li>
+     <li>Establish financial records.</li>
+     <li>Review business performance regularly.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- TRADE CENTRE -->
+<section class="site-page" id="trade">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">International Trade Knowledge Centre</div>
+   <h2>Import and Export Trade Centre</h2>
+   <p>A practical knowledge resource for entrepreneurs, importers, exporters, procurement professionals and businesses seeking to understand international trade operations. Explore the topics below to access detailed information.</p>
+  </div>
+
+  <div class="notice">
+   <strong>How to use this section:</strong> Select any topic below to open its detailed learning material on this page. You do not need to return to the homepage to read another topic.
+  </div>
+
+  <div class="topic-list">
+   <a class="topic-link" href="#trade-basics">1. Introduction to International Trade</a>
+   <a class="topic-link" href="#trade-planning">2. Import and Export Planning</a>
+   <a class="topic-link" href="#trade-documents">3. Import and Export Documentation</a>
+   <a class="topic-link" href="#trade-customs">4. Customs Procedures and Clearance</a>
+   <a class="topic-link" href="#trade-shipping">5. International Shipping and Logistics</a>
+   <a class="topic-link" href="#trade-incoterms">6. Incoterms and Delivery Responsibilities</a>
+   <a class="topic-link" href="#trade-compliance">7. Trade Compliance and Product Standards</a>
+   <a class="topic-link" href="#trade-costs">8. Import Costs and Landed Cost Calculation</a>
+   <a class="topic-link" href="#trade-payments">9. International Trade Payments</a>
+   <a class="topic-link" href="#trade-sourcing">10. International Sourcing and Supplier Verification</a>
+   <a class="topic-link" href="#trade-risk">11. Trade Risks and Risk Management</a>
+   <a class="topic-link" href="#trade-export">12. Export Market Development</a>
+   <a class="topic-link" href="#trade-regional">13. Regional and African Trade</a>
+   <a class="topic-link" href="#trade-checklist">14. Import and Export Checklists</a>
+   <a class="topic-link" href="#trade-authorities">15. Trade Authorities and Useful Resources</a>
+  </div>
+
+  <article class="topic-section" id="trade-basics">
+   <h2>1. Introduction to International Trade</h2>
+   <p>International trade refers to the exchange of goods and services between countries. It allows businesses to access products, raw materials, technologies and markets that may not be available locally or may be more competitive when sourced internationally.</p>
+   <h3>Understanding Imports</h3>
+   <p>An import is a good or service purchased from another country and brought into the buyer's country. Businesses import finished products for resale, raw materials for manufacturing, machinery, equipment and specialised supplies.</p>
+   <p>Importing can provide access to a wider range of products and suppliers. However, it also involves additional responsibilities such as supplier assessment, foreign currency payments, international transportation, customs clearance and regulatory compliance.</p>
+   <h3>Understanding Exports</h3>
+   <p>An export is a good or service sold to a buyer in another country. Exporting allows businesses to expand beyond their domestic market, reach new customers and potentially increase sales opportunities.</p>
+   <p>Exporters must understand the requirements of the destination market, including product standards, labelling, packaging, customs documentation, delivery arrangements and payment terms.</p>
+   <h3>Common Participants in International Trade</h3>
+   <ul>
+    <li><strong>Importer:</strong> The individual or business purchasing goods from another country.</li>
+    <li><strong>Exporter:</strong> The seller supplying goods to an overseas market.</li>
+    <li><strong>Supplier or manufacturer:</strong> The party producing or supplying the goods.</li>
+    <li><strong>Freight forwarder:</strong> The service provider coordinating transportation and related logistics.</li>
+    <li><strong>Customs agent:</strong> A professional assisting with customs declarations and clearance procedures.</li>
+    <li><strong>Shipping line or carrier:</strong> The company transporting cargo.</li>
+    <li><strong>Bank or payment provider:</strong> The institution facilitating international payments.</li>
+    <li><strong>Regulatory authority:</strong> The government body responsible for applicable controls and requirements.</li>
+   </ul>
+   <h3>Common Modes of International Transport</h3>
+   <ul>
+    <li><strong>Sea freight:</strong> Commonly used for large, heavy or non-urgent shipments.</li>
+    <li><strong>Air freight:</strong> Often suitable for urgent, valuable or lightweight cargo.</li>
+    <li><strong>Road transport:</strong> Important for regional trade and cross-border deliveries.</li>
+    <li><strong>Rail transport:</strong> Used on suitable freight routes, including some regional and international corridors.</li>
+   </ul>
+   <div class="notice"><strong>Important principle:</strong> A successful international trade transaction requires more than finding a buyer or supplier. Product suitability, pricing, documentation, logistics, compliance and payment arrangements must all be considered.</div>
+  </article>
+
+  <article class="topic-section" id="trade-planning">
+   <h2>2. Import and Export Planning</h2>
+   <p>Proper planning helps businesses identify opportunities, estimate costs, prepare documentation and reduce the risk of unexpected expenses. Before placing an order or accepting an export contract, establish whether the transaction is commercially and operationally viable.</p>
+   <h3>Product and Market Research</h3>
+   <ul>
+    <li>Identify the exact product, model, specifications and intended use.</li>
+    <li>Research local demand and potential customers.</li>
+    <li>Compare alternative suppliers and competing products.</li>
+    <li>Understand the product's tariff classification and regulatory status.</li>
+    <li>Check whether any permits, licences or conformity requirements apply.</li>
+   </ul>
+   <h3>Supplier and Buyer Assessment</h3>
+   <p>Verify the identity and business credentials of potential suppliers or buyers. Review their business history, contact details, references, product information and ability to meet contractual requirements.</p>
+   <p>Do not rely solely on online listings, social media profiles or attractive quotations. Where practical, request samples, independent inspections, references and verifiable company information.</p>
+   <h3>Financial and Operational Planning</h3>
+   <ul>
+    <li>Obtain detailed quotations and confirm what is included.</li>
+    <li>Estimate the full purchase, freight, insurance and clearance costs.</li>
+    <li>Consider currency exchange movements and payment charges.</li>
+    <li>Allow for transport delays and unexpected expenses.</li>
+    <li>Confirm the delivery schedule and cargo handling arrangements.</li>
+    <li>Determine the expected selling price and profit margin.</li>
+   </ul>
+   <h3>Import Planning Sequence</h3>
+   <ol>
+    <li>Identify a product and establish demand.</li>
+    <li>Research suppliers and compare quotations.</li>
+    <li>Verify supplier credentials and product specifications.</li>
+    <li>Check import restrictions, permits and standards.</li>
+    <li>Calculate estimated landed cost.</li>
+    <li>Agree on payment terms and delivery responsibilities.</li>
+    <li>Prepare the required documentation.</li>
+    <li>Arrange shipment, customs clearance and delivery.</li>
+    <li>Inspect the goods and reconcile the final costs.</li>
+   </ol>
+   <h3>Export Planning Sequence</h3>
+   <ol>
+    <li>Assess product quality and export readiness.</li>
+    <li>Research suitable overseas markets.</li>
+    <li>Identify and evaluate prospective buyers.</li>
+    <li>Check destination-country requirements.</li>
+    <li>Prepare quotations and agree on commercial terms.</li>
+    <li>Arrange production, packaging and inspection.</li>
+    <li>Prepare export and transport documents.</li>
+    <li>Arrange shipment and monitor delivery.</li>
+    <li>Confirm payment and retain transaction records.</li>
+   </ol>
+  </article>
+
+  <article class="topic-section" id="trade-documents">
+   <h2>3. Import and Export Documentation</h2>
+   <p>Trade documents provide evidence of the transaction, identify the goods and support customs clearance, transport, payment and regulatory compliance. Requirements vary according to the product, country of origin, destination and mode of transport.</p>
+   <h3>Commercial Documents</h3>
+   <h4>Pro Forma Invoice</h4>
+   <p>A preliminary quotation issued by a seller to a potential buyer. It normally identifies the goods, quantities, prices, currency, delivery terms and proposed payment conditions. It helps the buyer assess the transaction before placing an order.</p>
+   <h4>Commercial Invoice</h4>
+   <p>The seller's final commercial document showing the goods supplied and the amount payable. It usually includes seller and buyer details, product descriptions, quantities, unit prices, total value, currency and agreed trade terms.</p>
+   <h4>Packing List</h4>
+   <p>Provides details of how the goods are packed. It may include package numbers, descriptions, quantities, dimensions, net weight and gross weight. It assists cargo handling, inspection and customs verification.</p>
+   <h4>Purchase Order</h4>
+   <p>A document issued by a buyer to formally request goods or services from a supplier. It records the items, quantities, prices, delivery requirements and other purchasing conditions.</p>
+   <h3>Transport Documents</h3>
+   <h4>Bill of Lading</h4>
+   <p>A key document used in sea freight. Depending on its form and applicable rules, it can serve as a receipt for cargo, evidence of the contract of carriage and a document of title.</p>
+   <h4>Air Waybill</h4>
+   <p>A transport document issued for air cargo. It contains shipment details and evidence of the air carriage arrangement. It is generally not a document of title.</p>
+   <h4>Road Consignment Note</h4>
+   <p>Records the details of goods carried by road, including the parties, cargo description and transport arrangements.</p>
+   <h3>Origin and Regulatory Documents</h3>
+   <h4>Certificate of Origin</h4>
+   <p>Identifies the country in which goods originate under the applicable rules of origin. It may be needed to establish eligibility for preferential tariff treatment or to satisfy destination-country requirements.</p>
+   <h4>Inspection and Conformity Documents</h4>
+   <p>Depending on the product and destination, an importer or exporter may need inspection reports, certificates of conformity, health certificates, phytosanitary certificates or other technical documents.</p>
+   <h4>Import and Export Permits</h4>
+   <p>Some products are controlled or regulated and require approval from the relevant authority before importation or exportation.</p>
+   <h3>Why Document Accuracy Matters</h3>
+   <ul>
+    <li>Prevents delays arising from inconsistent shipment information.</li>
+    <li>Supports correct customs valuation and classification.</li>
+    <li>Helps verify the identity and quantity of goods.</li>
+    <li>Supports payment and banking procedures.</li>
+    <li>Provides records for accounting, auditing and dispute resolution.</li>
+   </ul>
+   <div class="warning"><strong>Practical advice:</strong> Check that the description, quantities, values, weights, country of origin and party details are consistent across the relevant documents before shipment.</div>
+  </article>
+
+  <article class="topic-section" id="trade-customs">
+   <h2>4. Customs Procedures and Clearance</h2>
+   <p>Customs clearance is the process through which imported or exported goods are declared to the relevant customs authority and assessed for compliance with applicable laws, duties, taxes and other requirements.</p>
+   <h3>Understanding Tariff Classification</h3>
+   <p>Goods are classified using the Harmonized System (HS), an internationally recognised product classification framework. The correct tariff code is important because it helps determine the applicable duty rate, trade measures and regulatory requirements.</p>
+   <p>Product descriptions should be sufficiently detailed to distinguish the goods from similar products. Classification should be confirmed using the relevant customs tariff and official guidance.</p>
+   <h3>Customs Value</h3>
+   <p>Customs valuation establishes the value used for assessing applicable customs duties and taxes. The transaction value is commonly the starting point where the relevant legal conditions are met, subject to applicable valuation rules and adjustments.</p>
+   <h3>Typical Import Clearance Process</h3>
+   <ol>
+    <li>Obtain the commercial and transport documents.</li>
+    <li>Confirm the correct tariff classification.</li>
+    <li>Determine the customs value and applicable rates.</li>
+    <li>Prepare and submit the customs declaration.</li>
+    <li>Provide permits, certificates and supporting documents where required.</li>
+    <li>Pay assessed duties, taxes and applicable charges.</li>
+    <li>Complete any required customs or regulatory inspection.</li>
+    <li>Obtain release and arrange delivery.</li>
+   </ol>
+   <h3>Common Causes of Clearance Delays</h3>
+   <ul>
+    <li>Incorrect or incomplete product descriptions.</li>
+    <li>Wrong or disputed tariff classification.</li>
+    <li>Differences between invoice and packing-list information.</li>
+    <li>Missing permits or conformity documentation.</li>
+    <li>Unclear customs valuation or supporting evidence.</li>
+    <li>Outstanding duties, taxes or other charges.</li>
+    <li>Regulatory inspection or verification requirements.</li>
+   </ul>
+   <h3>Customs Compliance in Kenya</h3>
+   <p>Importers and exporters should consult the Kenya Revenue Authority and relevant regulatory bodies for current requirements. The process may also involve other agencies depending on the nature of the goods.</p>
+   <div class="notice">Customs requirements and tax rates can change. Confirm the current tariff classification, applicable rates and clearance requirements before committing to a shipment.</div>
+  </article>
+
+  <article class="topic-section" id="trade-shipping">
+   <h2>5. International Shipping and Logistics</h2>
+   <p>International logistics involves moving goods from the supplier to the buyer while coordinating transport, handling, documentation, storage and delivery. The choice of transport method affects cost, transit time, cargo handling and the overall reliability of the supply chain.</p>
+   <h3>Sea Freight</h3>
+   <p>Sea freight is widely used for international cargo, particularly larger consignments. It can be suitable for machinery, furniture, industrial supplies, bulk cargo and containerised goods.</p>
+   <ul>
+    <li><strong>FCL:</strong> Full Container Load, where a shipment uses a full container.</li>
+    <li><strong>LCL:</strong> Less than Container Load, where cargo shares container space with other shipments.</li>
+   </ul>
+   <h3>Air Freight</h3>
+   <p>Air freight is generally faster than sea freight and may be appropriate for urgent, high-value, perishable or relatively lightweight shipments. It can, however, involve higher transportation costs and restrictions on certain goods.</p>
+   <h3>Road and Rail Freight</h3>
+   <p>Road transport is important for regional distribution and cross-border trade. Rail may provide an alternative for suitable routes and cargo types, particularly where freight infrastructure supports efficient movement.</p>
+   <h3>Choosing a Freight Forwarder</h3>
+   <ul>
+    <li>Confirm the provider's experience with the relevant cargo and route.</li>
+    <li>Request a detailed quotation.</li>
+    <li>Check what services and charges are included.</li>
+    <li>Confirm transit estimates and shipment tracking arrangements.</li>
+    <li>Understand cargo insurance options.</li>
+    <li>Clarify responsibility for customs documentation and clearance.</li>
+   </ul>
+   <h3>Important Shipping Costs</h3>
+   <p>Depending on the shipment, logistics costs may include freight, insurance, origin handling, destination handling, port charges, storage, documentation, customs clearance, inland transport and other service charges.</p>
+   <p>Request a complete quotation and identify potential additional charges before confirming a shipment.</p>
+  </article>
+
+  <article class="topic-section" id="trade-incoterms">
+   <h2>6. Incoterms and Delivery Responsibilities</h2>
+   <p>Incoterms are internationally recognised trade terms published by the International Chamber of Commerce. They help define responsibilities between sellers and buyers regarding delivery, transportation costs, risk transfer and certain export or import formalities.</p>
+   <h3>Common Incoterms 2020</h3>
+   <div class="table-wrap">
+    <table>
+     <thead><tr><th>Term</th><th>Meaning</th><th>General Explanation</th></tr></thead>
+     <tbody>
+      <tr><td>EXW</td><td>Ex Works</td><td>The seller makes the goods available at the agreed place. The buyer assumes substantial responsibility for collection and subsequent arrangements.</td></tr>
+      <tr><td>FCA</td><td>Free Carrier</td><td>The seller delivers the goods to the carrier or another nominated party at the agreed place.</td></tr>
+      <tr><td>FOB</td><td>Free on Board</td><td>For sea and inland waterway transport. Delivery and risk transfer occur when the goods are on board the vessel at the named port of shipment.</td></tr>
+      <tr><td>CFR</td><td>Cost and Freight</td><td>For sea and inland waterway transport. The seller pays freight to the named destination port, while risk transfers when goods are on board at the shipment port.</td></tr>
+      <tr><td>CIF</td><td>Cost, Insurance and Freight</td><td>For sea and inland waterway transport. The seller pays freight and specified insurance, while risk transfers at the shipment port when goods are on board.</td></tr>
+      <tr><td>CPT</td><td>Carriage Paid To</td><td>The seller pays carriage to the named destination, while risk transfers when goods are handed to the carrier.</td></tr>
+      <tr><td>CIP</td><td>Carriage and Insurance Paid To</td><td>The seller pays carriage and required insurance to the named destination, while risk transfers when goods are handed to the carrier.</td></tr>
+      <tr><td>DAP</td><td>Delivered at Place</td><td>The seller delivers goods at the named destination ready for unloading.</td></tr>
+      <tr><td>DPU</td><td>Delivered at Place Unloaded</td><td>The seller delivers and unloads the goods at the named destination.</td></tr>
+      <tr><td>DDP</td><td>Delivered Duty Paid</td><td>The seller assumes extensive delivery responsibilities, including import clearance and applicable import duties and taxes.</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <h3>Why Incoterms Matter</h3>
+   <ul>
+    <li>Clarify which party arranges and pays for transportation.</li>
+    <li>Identify where delivery takes place.</li>
+    <li>Establish the point at which risk transfers.</li>
+    <li>Clarify certain export and import clearance responsibilities.</li>
+    <li>Reduce misunderstandings during contract negotiations.</li>
+   </ul>
+   <div class="warning">Incoterms do not determine ownership transfer, payment terms or every aspect of a sales contract. Always specify the chosen rule and the precise named place or port, for example, "CIF Mombasa Port, Incoterms 2020".</div>
+  </article>
+
+  <!-- PART 1 ENDS HERE -->
+  <!-- PART 2 CONTINUES WITH TRADE TOPICS 7-15 AND BUSINESS ACADEMY -->
