@@ -1,1 +1,577 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NOVARIS GLOBAL PARTNERS provides import and export consultancy, practical business resources, digital tools and business solutions.">
+<meta name="theme-color" content="#10243a">
+<title>NOVARIS GLOBAL PARTNERS | Trade. Expertise. Digital Solutions.</title>
+
+<style>
+:root{
+  --navy:#10243a;
+  --navy2:#183650;
+  --blue:#176b91;
+  --teal:#159b91;
+  --gold:#c99a3b;
+  --ink:#263746;
+  --muted:#657585;
+  --light:#f3f7fa;
+  --white:#ffffff;
+  --border:#dce5eb;
+  --shadow:0 8px 28px rgba(16,36,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  line-height:1.65;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:var(--teal)}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.container{width:min(1160px,92%);margin:auto}
+.site-header{
+  background:var(--navy);
+  color:#fff;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 3px 14px rgba(0,0,0,.16);
+}
+.header-inner{
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand-mark{
+  width:43px;height:43px;border:2px solid var(--gold);
+  border-radius:8px;display:grid;place-items:center;
+  color:var(--gold);font-size:21px;font-weight:800;
+}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:1.2px;line-height:1.25}
+.brand-tag{font-size:10px;color:#c5d5df;letter-spacing:1.5px;margin-top:5px}
+.main-nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.main-nav a{
+  color:#e9f1f5;padding:10px 9px;border-radius:5px;
+  font-size:13px;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a.active{background:#24465e;color:#fff}
+.menu-toggle{
+  display:none;background:transparent;border:1px solid #6b8293;
+  color:#fff;padding:8px 12px;border-radius:5px;font-size:20px;
+}
+.trust-strip{background:#eaf2f5;border-bottom:1px solid var(--border)}
+.trust-inner{
+  display:flex;justify-content:center;gap:28px;flex-wrap:wrap;
+  padding:10px 0;color:var(--navy2);font-size:12px;font-weight:700;
+}
+.trust-inner span:before{content:"✓";color:var(--teal);margin-right:7px}
+main{min-height:60vh}
+.site-page{display:none;min-height:65vh;padding:54px 0 65px}
+.site-page.page-active{display:block}
+.hero{
+  background:linear-gradient(115deg,rgba(16,36,58,.98),rgba(23,82,105,.94));
+  color:#fff;padding:86px 0 82px;
+}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:45px;align-items:center}
+.eyebrow{
+  color:var(--gold);font-size:12px;font-weight:800;
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;
+}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.13;margin:0 0 20px}
+.hero p{font-size:17px;color:#dce8ee;max-width:690px;margin:0 0 28px}
+.hero-panel{
+  border:1px solid rgba(255,255,255,.23);background:rgba(255,255,255,.08);
+  border-radius:12px;padding:27px;
+}
+.hero-panel h3{margin:0 0 12px;color:#fff}
+.hero-panel p{font-size:14px;margin:0;color:#dce8ee}
+.hero-stat{font-size:30px;color:var(--gold);font-weight:800;margin-bottom:5px}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 19px;border-radius:5px;
+  font-weight:700;font-size:14px;border:1px solid transparent;
+}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:#117e77;color:#fff}
+.btn-outline{border-color:#d9e5ec;color:#fff}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-gold{background:var(--gold);color:#172b3d}
+.section{padding:58px 0}
+.section.alt{background:var(--light)}
+.section-heading{text-align:center;max-width:760px;margin:0 auto 34px}
+.section-heading .eyebrow{color:var(--teal)}
+.section-heading h2{font-size:clamp(25px,3vw,34px);color:var(--navy);margin:0 0 10px}
+.section-heading p{color:var(--muted);margin:0}
+.page-heading{margin-bottom:35px}
+.page-heading h1{font-size:clamp(29px,4vw,40px);color:var(--navy);margin:0 0 10px}
+.page-heading p{color:var(--muted);max-width:850px;margin:0}
+.grid{display:grid;gap:20px}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:#fff;border:1px solid var(--border);border-radius:9px;
+  padding:23px;box-shadow:var(--shadow);height:100%;
+}
+.card h3{margin:0 0 9px;color:var(--navy);font-size:18px}
+.card p{color:var(--muted);font-size:14px;margin:0 0 13px}
+.card-icon{font-size:25px;margin-bottom:12px;color:var(--teal)}
+.card-link{font-weight:700;font-size:13px}
+.feature-band{
+  background:var(--navy);color:#fff;border-radius:10px;
+  padding:30px;display:flex;align-items:center;justify-content:space-between;
+  gap:25px;margin-top:30px;
+}
+.feature-band h3{margin:0 0 7px}
+.feature-band p{margin:0;color:#d4e1e8;font-size:14px}
+.info-box{
+  padding:18px 20px;background:#edf6f6;border-left:4px solid var(--teal);
+  border-radius:5px;margin:20px 0;font-size:14px;
+}
+.note{
+  background:#fff8e9;border-left:4px solid var(--gold);
+  padding:16px 18px;margin:18px 0;border-radius:4px;font-size:14px;
+}
+.topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.topic-list a{
+  display:block;padding:12px 15px;background:#fff;border:1px solid var(--border);
+  border-radius:5px;font-size:14px;font-weight:700;
+}
+.topic-list a:hover{border-color:var(--teal);background:#f3fbfa}
+.topic{
+  padding:24px 0;border-bottom:1px solid var(--border);scroll-margin-top:105px;
+}
+.topic:last-child{border-bottom:0}
+.topic h3{color:var(--navy);margin:0 0 10px}
+.topic h4{color:var(--blue);margin:17px 0 6px}
+.topic p,.topic li{font-size:14px}
+.topic ul{padding-left:22px}
+.tool-card label{display:block;font-weight:700;font-size:13px;margin:12px 0 5px}
+.tool-card input,.tool-card select,.contact-form input,.contact-form textarea{
+  width:100%;padding:11px;border:1px solid #cbd7df;border-radius:5px;background:#fff;
+}
+.result{
+  margin-top:15px;padding:13px;background:#edf6f6;
+  border-radius:5px;font-weight:700;color:var(--navy);font-size:14px;
+}
+.small{font-size:12px;color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.resource-links{padding-left:18px}
+.resource-links li{margin:8px 0}
+.site-footer{background:#0c1c2b;color:#d7e2e9;padding:48px 0 18px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h3,.site-footer h4{color:#fff;margin:0 0 13px}
+.site-footer p,.site-footer li{font-size:13px;color:#c1d0d9}
+.site-footer a{color:#d5e2e9}
+.site-footer a:hover{color:var(--gold)}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin:7px 0}
+.footer-bottom{
+  border-top:1px solid #314353;margin-top:30px;padding-top:16px;
+  display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;
+  font-size:12px;color:#aebec8;
+}
+.back-top{
+  position:fixed;right:18px;bottom:18px;background:var(--teal);
+  color:#fff;width:43px;height:43px;border-radius:50%;
+  display:grid;place-items:center;font-size:20px;z-index:50;
+}
+.contact-form{max-width:720px}
+.contact-form label{display:block;font-weight:700;font-size:13px;margin:13px 0 5px}
+.contact-form textarea{min-height:140px;resize:vertical}
+@media(max-width:950px){
+  .header-inner{flex-wrap:wrap;padding:13px 0}
+  .menu-toggle{display:block}
+  .main-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:8px 0}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:11px}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+  .site-page{padding:38px 0 48px}
+  .hero{padding:58px 0}
+  .grid-2,.grid-3,.grid-4,.two-col,.topic-list{grid-template-columns:1fr}
+  .feature-band{display:block}
+  .feature-band .btn{margin-top:17px}
+  .footer-grid{grid-template-columns:1fr}
+  .trust-inner{gap:10px 18px}
+}
+</style>
+</head>
+
+<body data-page="home">
+
+<header class="site-header">
+ <div class="container header-inner">
+  <a class="brand" href="#home" aria-label="NOVARIS GLOBAL PARTNERS Home">
+   <span class="brand-mark">N</span>
+   <span>
+    <span class="brand-name">NOVARIS GLOBAL PARTNERS</span>
+    <span class="brand-tag">TRADE • EXPERTISE • DIGITAL SOLUTIONS</span>
+   </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <nav class="main-nav" id="mainNav">
+   <a href="#home" class="active">Home</a>
+   <a href="#services">Services</a>
+   <a href="#import-export">Trade Centre</a>
+   <a href="#tools">Free Tools</a>
+   <a href="#business">Business Academy</a>
+   <a href="#productivity">Productivity</a>
+   <a href="#resources">Resources</a>
+   <a href="#about">About</a>
+   <a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<div class="trust-strip">
+ <div class="container trust-inner">
+  <span>Trade Knowledge</span>
+  <span>Business Support</span>
+  <span>Practical Digital Tools</span>
+  <span>Professional Resources</span>
+ </div>
+</div>
+
+<main>
+
+<!-- HOME PAGE -->
+<section class="site-page page-active" id="home">
+ <div class="hero">
+  <div class="container hero-grid">
+   <div>
+    <div class="eyebrow">Trade • Expertise • Digital Solutions</div>
+    <h1>Connecting Businesses to Trade, Knowledge and Opportunity</h1>
+    <p>NOVARIS GLOBAL PARTNERS provides practical import and export consultancy, business resources, digital tools and solutions designed to help businesses make informed decisions and operate with confidence.</p>
+    <div class="btn-row">
+     <a class="btn btn-primary" href="#services">Explore Our Services</a>
+     <a class="btn btn-outline" href="#import-export">Explore Trade Centre</a>
+    </div>
+   </div>
+   <div class="hero-panel">
+    <div class="hero-stat">N</div>
+    <h3>Your Partner in Business and International Trade</h3>
+    <p>Practical guidance, useful resources and accessible tools for entrepreneurs, importers, exporters and growing businesses.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="section">
+  <div class="container">
+   <div class="section-heading">
+    <div class="eyebrow">What We Do</div>
+    <h2>Practical Support for Business Growth</h2>
+    <p>We bring together trade expertise, business education and digital resources in one accessible platform.</p>
+   </div>
+   <div class="grid grid-3">
+    <article class="card">
+     <div class="card-icon">🌍</div>
+     <h3>Import & Export Consultancy</h3>
+     <p>Guidance on international trade processes, documentation, sourcing, shipping, customs and trade compliance.</p>
+     <a class="card-link" href="#consultancy">Explore consultancy →</a>
+    </article>
+    <article class="card">
+     <div class="card-icon">📊</div>
+     <h3>Digital Products & Business Tools</h3>
+     <p>Practical calculators, templates, planners and digital resources to support business decisions and daily operations.</p>
+     <a class="card-link" href="#digital">Explore digital solutions →</a>
+    </article>
+    <article class="card">
+     <div class="card-icon">📚</div>
+     <h3>Business Resources & Education</h3>
+     <p>Useful learning materials and business guidance for startups, entrepreneurs and established enterprises.</p>
+     <a class="card-link" href="#business">Explore the academy →</a>
+    </article>
+   </div>
+  </div>
+ </div>
+
+ <div class="section alt">
+  <div class="container">
+   <div class="section-heading">
+    <div class="eyebrow">Explore the Platform</div>
+    <h2>Knowledge and Tools for Better Decisions</h2>
+    <p>Access practical information and resources through the dedicated areas of our platform.</p>
+   </div>
+   <div class="grid grid-3">
+    <article class="card">
+     <h3>Import & Export Knowledge Centre</h3>
+     <p>Understand trade procedures, shipping, customs, documentation, payments and compliance.</p>
+     <a class="card-link" href="#import-export">Visit Trade Centre →</a>
+    </article>
+    <article class="card">
+     <h3>Free Business Calculators</h3>
+     <p>Estimate business profit, selling prices and indicative import taxes using simple tools.</p>
+     <a class="card-link" href="#tools">Use free tools →</a>
+    </article>
+    <article class="card">
+     <h3>Small Business Academy</h3>
+     <p>Learn about planning, record keeping, marketing, finance, customer service and growth.</p>
+     <a class="card-link" href="#business">Start learning →</a>
+    </article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES PAGE -->
+<section class="site-page" id="services">
+ <div class="container">
+  <div class="page-heading">
+   <div class="eyebrow">Our Services</div>
+   <h1>Business, Trade and Digital Solutions</h1>
+   <p>NOVARIS GLOBAL PARTNERS focuses on practical support that helps businesses understand international trade, strengthen operations and access useful digital resources.</p>
+  </div>
+  <div class="grid grid-2">
+   <article class="card">
+    <div class="card-icon">🌐</div>
+    <h3>Import & Export Consultancy</h3>
+    <p>Trade process guidance, import planning, export readiness, documentation support, sourcing considerations and logistics guidance.</p>
+    <a class="card-link" href="#consultancy">Learn about consultancy →</a>
+   </article>
+   <article class="card">
+    <div class="card-icon">🧰</div>
+    <h3>Digital Products & Business Tools</h3>
+    <p>Business templates, calculators, trackers, planning resources and downloadable digital products.</p>
+    <a class="card-link" href="#digital">View digital products →</a>
+   </article>
+   <article class="card">
+    <div class="card-icon">📖</div>
+    <h3>Business Education & Resources</h3>
+    <p>Practical learning materials covering business setup, management, marketing, productivity and growth.</p>
+    <a class="card-link" href="#business">Visit Business Academy →</a>
+   </article>
+   <article class="card">
+    <div class="card-icon">💡</div>
+    <h3>Business Information & Digital Solutions</h3>
+    <p>Accessible information and tools that help entrepreneurs organise work, assess costs and make informed decisions.</p>
+    <a class="card-link" href="#resources">Explore resources →</a>
+   </article>
+  </div>
+  <div class="feature-band">
+   <div>
+    <h3>Need guidance on an import or export matter?</h3>
+    <p>Contact us with a brief description of your business requirement.</p>
+   </div>
+   <a class="btn btn-gold" href="#contact">Make an Enquiry</a>
+  </div>
+ </div>
+</section>
+
+<!-- FREE TOOLS PAGE -->
+<section class="site-page" id="tools">
+ <div class="container">
+  <div class="page-heading">
+   <div class="eyebrow">Free Tools</div>
+   <h1>Business Calculators</h1>
+   <p>Use these simple calculators to make basic estimates. Results are indicative and should be checked against your actual costs, applicable rates and business circumstances.</p>
+  </div>
+
+  <div class="grid grid-3">
+   <article class="card tool-card">
+    <h3>1. Business Profit Calculator</h3>
+    <p>Estimate the difference between business income and expenses.</p>
+    <label for="income">Total income</label>
+    <input type="number" id="income" min="0" step="0.01" placeholder="Enter total income">
+    <label for="expenses">Total expenses</label>
+    <input type="number" id="expenses" min="0" step="0.01" placeholder="Enter total expenses">
+    <button class="btn btn-primary" type="button" onclick="calculateBusiness()">Calculate Profit</button>
+    <div class="result" id="businessResult" aria-live="polite">Your result will appear here.</div>
+   </article>
+
+   <article class="card tool-card">
+    <h3>2. Product Selling Price Calculator</h3>
+    <p>Estimate a selling price using product cost and a markup percentage.</p>
+    <label for="unitCost">Unit purchase cost</label>
+    <input type="number" id="unitCost" min="0" step="0.01" placeholder="Enter unit cost">
+    <label for="otherCost">Other unit costs</label>
+    <input type="number" id="otherCost" min="0" step="0.01" placeholder="Transport, packaging, etc.">
+    <label for="markup">Markup percentage</label>
+    <input type="number" id="markup" min="0" step="0.01" placeholder="e.g. 30">
+    <button class="btn btn-primary" type="button" onclick="calculatePrice()">Calculate Price</button>
+    <div class="result" id="priceResult" aria-live="polite">Your result will appear here.</div>
+   </article>
+
+   <article class="card tool-card">
+    <h3>3. Indicative Import Tax Estimator</h3>
+    <p>Estimate import taxes using a CIF value and entered rates.</p>
+    <label for="cif">CIF value (KES)</label>
+    <input type="number" id="cif" min="0" step="0.01" placeholder="Enter CIF value">
+    <label for="dutyRate">Import duty rate (%)</label>
+    <input type="number" id="dutyRate" min="0" step="0.01" placeholder="Enter applicable rate">
+    <label for="exciseRate">Excise duty rate (%)</label>
+    <input type="number" id="exciseRate" min="0" step="0.01" placeholder="Enter applicable rate or 0">
+    <label for="vatRate">VAT rate (%)</label>
+    <input type="number" id="vatRate" min="0" step="0.01" placeholder="Enter applicable rate">
+    <button class="btn btn-primary" type="button" onclick="calculateImport()">Estimate Taxes</button>
+    <div class="result" id="importResult" aria-live="polite">Your estimate will appear here.</div>
+   </article>
+  </div>
+
+  <div class="note">
+   <strong>Important:</strong> The import tax estimator is a simplified planning tool, not an official customs assessment. Actual taxes and levies depend on the product's tariff classification, country of origin, customs valuation, exemptions and current Kenyan regulations. Confirm rates with the Kenya Revenue Authority and relevant authorities before making payments or import decisions.
+  </div>
+ </div>
+</section>
+
+<!-- IMPORT & EXPORT KNOWLEDGE CENTRE -->
+<section class="site-page" id="import-export">
+ <div class="container">
+  <div class="page-heading">
+   <div class="eyebrow">International Trade</div>
+   <h1>Import & Export Knowledge Centre</h1>
+   <p>A practical learning centre covering the key stages of international trade, from identifying products and suppliers to documentation, shipping, customs clearance and payment.</p>
+  </div>
+
+  <div class="info-box">
+   International trade requirements vary by product, origin, destination and transaction. Always verify current procedures with the relevant customs authority, regulator, bank, shipping provider or licensed professional.
+  </div>
+
+  <h2 style="color:var(--navy)">Explore the Trade Topics</h2>
+  <div class="topic-list">
+   <a href="#trade-basics">1. Introduction to Import & Export</a>
+   <a href="#trade-planning">2. Trade Planning & Market Research</a>
+   <a href="#trade-documents">3. Import & Export Documentation</a>
+   <a href="#trade-customs">4. Customs Clearance & Procedures</a>
+   <a href="#trade-shipping">5. Shipping & Freight Logistics</a>
+   <a href="#trade-incoterms">6. Incoterms & Delivery Responsibilities</a>
+   <a href="#trade-compliance">7. Trade Compliance & Regulations</a>
+   <a href="#trade-costs">8. Import Costs & Landed Cost</a>
+   <a href="#trade-payments">9. International Trade Payments</a>
+   <a href="#trade-sourcing">10. Supplier Sourcing & Verification</a>
+   <a href="#trade-risk">11. Trade Risks & Risk Management</a>
+   <a href="#trade-export">12. Export Readiness & Procedures</a>
+   <a href="#trade-regional">13. East African & Regional Trade</a>
+   <a href="#trade-checklist">14. Import & Export Checklists</a>
+   <a href="#trade-authorities">15. Official Trade Resources</a>
+  </div>
+
+  <article class="topic" id="trade-basics">
+   <h3>1. Introduction to Import & Export</h3>
+   <p><strong>Importing</strong> is the process of bringing goods or services into a country from another country. <strong>Exporting</strong> is the process of selling or sending goods or services from one country to another.</p>
+   <h4>Why businesses trade internationally</h4>
+   <ul>
+    <li>Access products, equipment and raw materials not readily available locally.</li>
+    <li>Reach new customers and markets beyond the domestic market.</li>
+    <li>Source competitively and diversify suppliers.</li>
+    <li>Expand production, distribution and business opportunities.</li>
+   </ul>
+   <h4>Key participants</h4>
+   <p>Depending on the transaction, participants may include buyers, sellers, manufacturers, freight forwarders, shipping lines, airlines, customs agents, banks, insurers, inspection bodies and government regulators.</p>
+  </article>
+
+  <article class="topic" id="trade-planning">
+   <h3>2. Trade Planning & Market Research</h3>
+   <p>Successful international trade begins with research and preparation. A buyer should understand the product, market demand, supplier capability, total cost and applicable regulatory requirements before committing funds.</p>
+   <h4>Important planning steps</h4>
+   <ul>
+    <li>Define the product specifications, quality, quantity and intended use.</li>
+    <li>Research demand, competition and realistic selling prices.</li>
+    <li>Identify potential suppliers or customers and verify their legitimacy.</li>
+    <li>Check import or export restrictions, permits, standards and taxes.</li>
+    <li>Compare transport options, insurance, delivery times and total landed cost.</li>
+    <li>Prepare a cash-flow plan and allow for unexpected expenses.</li>
+   </ul>
+  </article>
+
+  <article class="topic" id="trade-documents">
+   <h3>3. Import & Export Documentation</h3>
+   <p>Trade documents provide evidence of the transaction, identify the goods and support customs clearance, transport, payment and regulatory compliance.</p>
+   <h4>Commercial documents</h4>
+   <ul>
+    <li><strong>Pro Forma Invoice:</strong> A preliminary quotation issued by a seller, showing proposed goods, prices and terms.</li>
+    <li><strong>Commercial Invoice:</strong> The seller's final invoice showing the goods sold, values, parties and transaction details.</li>
+    <li><strong>Packing List:</strong> Describes package contents, quantities, weights, dimensions and package markings.</li>
+    <li><strong>Purchase Order:</strong> A buyer's formal order specifying the goods and agreed purchasing terms.</li>
+    <li><strong>Sales Contract:</strong> Records the terms agreed between buyer and seller.</li>
+   </ul>
+   <h4>Transport and customs documents</h4>
+   <ul>
+    <li><strong>Bill of Lading:</strong> A key sea-freight transport document and, depending on its type, evidence of the contract of carriage and document of title.</li>
+    <li><strong>Air Waybill:</strong> A document issued for air cargo, evidencing the air carriage contract.</li>
+    <li><strong>Certificate of Origin:</strong> Identifies the country in which goods originate, where required.</li>
+    <li><strong>Import Declaration / Customs Entry:</strong> Customs declarations required for the relevant import process.</li>
+    <li><strong>Insurance Certificate:</strong> Evidence of cargo insurance where insurance is arranged.</li>
+   </ul>
+   <h4>Regulatory documents</h4>
+   <p>Depending on the product, authorities may require permits, licences, health or phytosanitary certificates, conformity documents, inspection reports or other approvals.</p>
+   <div class="note">Document requirements are product- and destination-specific. Confirm the exact requirements before shipment to avoid delays, penalties or additional costs.</div>
+  </article>
+
+  <article class="topic" id="trade-customs">
+   <h3>4. Customs Clearance & Procedures</h3>
+   <p>Customs clearance is the process through which goods are declared to the relevant customs authority and assessed for compliance, duties and taxes before release.</p>
+   <h4>Typical import clearance stages</h4>
+   <ol>
+    <li>Obtain the supplier's commercial and shipping documents.</li>
+    <li>Confirm the correct tariff classification and customs value.</li>
+    <li>Obtain applicable permits, certificates and regulatory approvals.</li>
+    <li>Submit the required customs declaration through the applicable system.</li>
+    <li>Pay assessed duties, taxes and applicable charges.</li>
+    <li>Complete any required inspection, verification or examination.</li>
+    <li>Obtain release and arrange collection or delivery.</li>
+   </ol>
+   <p>In Kenya, importers should confirm current procedures and requirements with the <a href="https://www.kra.go.ke/" target="_blank" rel="noopener">Kenya Revenue Authority (KRA)</a> and relevant regulatory bodies.</p>
+  </article>
+
+  <article class="topic" id="trade-shipping">
+   <h3>5. Shipping & Freight Logistics</h3>
+   <p>Choosing the right transport method affects cost, delivery time, handling requirements and risk.</p>
+   <h4>Main transport options</h4>
+   <ul>
+    <li><strong>Sea freight:</strong> Common for large, heavy or non-urgent consignments. Options include full container load (FCL) and less than container load (LCL).</li>
+    <li><strong>Air freight:</strong> Often faster and suitable for urgent, high-value or lighter consignments, but generally more expensive.</li>
+    <li><strong>Road freight:</strong> Important for regional and cross-border movement, including trade within East Africa.</li>
+    <li><strong>Rail freight:</strong> Can support inland cargo movement on available routes and services.</li>
+   </ul>
+   <h4>Freight planning considerations</h4>
+   <p>Compare freight rates, transit times, routing, cargo dimensions, weight, handling charges, storage, demurrage, detention, insurance and final delivery costs. Request a written quotation that clearly identifies what is included and excluded.</p>
+  </article>
+
+  <article class="topic" id="trade-incoterms">
+   <h3>6. Incoterms & Delivery Responsibilities</h3>
+   <p>Incoterms are internationally recognised trade terms published by the International Chamber of Commerce. They help buyers and sellers define delivery obligations, allocation of costs and transfer of risk.</p>
+   <h4>Common Incoterms 2020</h4>
+   <ul>
+    <li><strong>EXW – Ex Works:</strong> The seller makes the goods available at the named place; the buyer takes on most transport-related responsibilities.</li>
+    <li><strong>FCA – Free Carrier:</strong> The seller delivers the goods to the carrier or other nominated party at the agreed place.</li>
+    <li><strong>FOB – Free on Board:</strong> Used for sea and inland waterway transport; delivery and risk transfer occur when goods are on board the vessel.</li>
+    <li><strong>CFR – Cost and Freight:</strong> The seller pays freight to the named destination port, while risk transfers when goods are on board the vessel.</li>
+    <li><strong>CIF – Cost, Insurance and Freight:</strong> Similar to CFR, with the seller also arranging the required minimum insurance cover.</li>
+    <li><strong>DAP – Delivered at Place:</strong> The seller delivers the goods at the named destination, ready for unloading.</li>
+    <li><strong>DPU – Delivered at Place Unloaded:</strong> The seller delivers and unloads the goods at the named destination.</li>
+    <li><strong>DDP – Delivered Duty Paid:</strong> The seller takes responsibility for delivery and import clearance, including duties and taxes, subject to the agreed terms and ability to complete those obligations.</li>
+   </ul>
+   <div class="note">Always state the Incoterms rule, the named place or port and “Incoterms 2020” in the sales contract or quotation. Not every Incoterm is suitable for every transport mode.</div>
+  </article>
+
+  <article class="topic" id="trade-compliance">
+   <h3>7. Trade Compliance & Regulations</h3>
+   <p>Trade compliance means meeting the customs, tax, safety, quality, licensing and other legal requirements that apply to a product and transaction.</p>
+   <h4>Areas to verify before shipment</h4>
+   <ul>
+    <li>Tariff classification and applicable customs duties.</li>
+    <li>Import or export prohibitions, restrictions and licensing.</li>
+    <li>Product standards, conformity assessment and inspection.</li>
+    <li>Labelling, packaging, safety and technical requirements.</li>
+    <li>Sanitary, phytosanitary or health requirements where relevant.</li>
+    <li>Rules of origin and eligibility for preferential tariff treatment.</li>
+   </ul>
+   <p>For Kenya, check the requirements of KRA, the Kenya Bureau of Standards (KEBS) and any other regulator responsible for the particular product.</p>
+  </article>
